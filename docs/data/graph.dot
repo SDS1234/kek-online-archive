@@ -5898,11 +5898,11 @@ digraph {
     label="Ancat Holding GmbH"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=0
-    num_medias_weighted=0.0000
+    num_medias=3
+    num_medias_weighted=0.0480
     name="6afef033-1aa8-42ba-93c8-270de58f3e75"
     in_degree=0
-    out_degree=0
+    out_degree=1
   ];
   492 [
     type=shareholder
@@ -7974,11 +7974,11 @@ digraph {
     label="Artémis Group"
     num_owners=1
     num_owners_weighted=1.0000
-    num_medias=3
-    num_medias_weighted=0.0463
+    num_medias=0
+    num_medias_weighted=0.0000
     name="5be1a6b6-a82b-4548-a764-634389002df2"
     in_degree=1
-    out_degree=2
+    out_degree=1
   ];
   665 [
     type=shareholder
@@ -18210,8 +18210,8 @@ digraph {
     label="Bolloré Group"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=38
-    num_medias_weighted=0.3340
+    num_medias=34
+    num_medias_weighted=0.2980
     name="60e58d66-6e5a-4aae-a010-164d9f2255a1"
     in_degree=0
     out_degree=1
@@ -19038,8 +19038,8 @@ digraph {
     label="BPIfrance/Caisse des Dépots"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=38
-    num_medias_weighted=0.0399
+    num_medias=34
+    num_medias_weighted=0.0356
     name="60e58e1d-25a7-487c-90f9-acd78336901a"
     in_degree=0
     out_degree=1
@@ -25350,7 +25350,7 @@ digraph {
     label="Chrzanowski, Gerd"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=2
+    num_medias=0
     num_medias_weighted=0.0000
     name="6992f318-3a95-4c36-82d2-fcf146506b5d"
     in_degree=0
@@ -27808,10 +27808,10 @@ digraph {
     type=shareholder
     state=active
     label="D. Schwarz Beteiligungs-KG"
-    num_owners=27
+    num_owners=28
     num_owners_weighted=4.0000
-    num_medias=2
-    num_medias_weighted=0.8420
+    num_medias=0
+    num_medias_weighted=0.0000
     name="698b5e29-2723-434b-9515-bcc48b9a710b"
     in_degree=8
     out_degree=1
@@ -29418,7 +29418,7 @@ digraph {
     label="Delta-Stiftung"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=2
+    num_medias=0
     num_medias_weighted=0.0000
     name="698b5dc8-311f-4db3-a485-48407f98207a"
     in_degree=0
@@ -32034,7 +32034,7 @@ digraph {
     label="Die JUSTUS gGmbH"
     num_owners=7
     num_owners_weighted=5.0166
-    num_medias=2
+    num_medias=0
     num_medias_weighted=0.0000
     name="698de9c2-92bf-4ea1-bce8-7eef586ff1a0"
     in_degree=1
@@ -32730,7 +32730,7 @@ digraph {
     label="Dieter Schwarz Stiftung"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=2
+    num_medias=0
     num_medias_weighted=0.0000
     name="699dbb4e-8a15-411b-b3ac-ef55fbb8148e"
     in_degree=0
@@ -32742,8 +32742,8 @@ digraph {
     label="Dieter Schwarz Stiftung für Kunst & Kultur"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=2
-    num_medias_weighted=0.4208
+    num_medias=0
+    num_medias_weighted=0.0000
     name="6992e821-77a7-47dc-8b2c-021dcd48055d"
     in_degree=0
     out_degree=1
@@ -32754,8 +32754,8 @@ digraph {
     label="Dieter Schwarz Stiftung für Wissenschaft und Forschung"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=2
-    num_medias_weighted=0.4208
+    num_medias=0
+    num_medias_weighted=0.0000
     name="6992e6e4-0e8a-430d-8f9d-fd8e22656b11"
     in_degree=0
     out_degree=1
@@ -32766,7 +32766,7 @@ digraph {
     label="Dieter Schwarz Stiftung gGmbH"
     num_owners=2
     num_owners_weighted=2.0000
-    num_medias=2
+    num_medias=0
     num_medias_weighted=0.0000
     name="6992e2b8-79c9-42d0-99f4-450716734c80"
     in_degree=2
@@ -32778,10 +32778,10 @@ digraph {
     label="Dieter Schwarz TV-Vermögensverwaltung GmbH"
     num_owners=6
     num_owners_weighted=4.0166
-    num_medias=2
+    num_medias=0
     num_medias_weighted=0.0000
     name="698defba-caa1-4606-875e-ca16e51c9079"
-    in_degree=2
+    in_degree=4
     out_degree=4
   ];
   2732 [
@@ -37096,7 +37096,7 @@ digraph {
     type=tv
     state=active
     label="Dyn Sport"
-    num_owners=51
+    num_owners=52
     num_owners_weighted=11.8505
     num_medias=0
     num_medias_weighted=0.0000
@@ -37108,7 +37108,7 @@ digraph {
     type=shareholder
     state=active
     label="Dyn Sport GmbH"
-    num_owners=50
+    num_owners=51
     num_owners_weighted=10.8505
     num_medias=2
     num_medias_weighted=2.0000
@@ -39570,8 +39570,8 @@ digraph {
     label="Eigenbesitz der MFE MEDIAFOREUROPE N. V."
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=38
-    num_medias_weighted=0.8135
+    num_medias=34
+    num_medias_weighted=0.7258
     name="6093bde5-43f4-4cfa-a6c0-67fbfa691ec1"
     in_degree=0
     out_degree=1
@@ -39666,8 +39666,8 @@ digraph {
     label="Eigenbesitz der ProSiebenSat.1 Media SE"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=38
-    num_medias_weighted=0.0297
+    num_medias=34
+    num_medias_weighted=0.0265
     name="5be1a6b6-dfaa-4fce-bcf0-b3356fcf2e98"
     in_degree=0
     out_degree=1
@@ -40074,8 +40074,8 @@ digraph {
     label="Eigenbesitz der Vivendi S.A."
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=38
-    num_medias_weighted=0.0146
+    num_medias=34
+    num_medias_weighted=0.0130
     name="60e58ce5-4e1e-426a-be5f-48f216151895"
     in_degree=0
     out_degree=1
@@ -42519,7 +42519,7 @@ digraph {
   3543 [
     type=shareholder
     state=active
-    label="Erbengemeinschaft Erich Schneegass (Manfred Schneegass, Heidi Bartel)"
+    label="Erbengemeinschaft Erich Schneegass (Manfred Schneegass, Alexander Matthias Bartel)"
     num_owners=0
     num_owners_weighted=0.0000
     num_medias=66
@@ -45990,8 +45990,8 @@ digraph {
     label="Familie Berlusconi"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=38
-    num_medias_weighted=13.6329
+    num_medias=34
+    num_medias_weighted=12.1631
     name="607ea08d-b286-4394-9f37-8bccc08d640f"
     in_degree=0
     out_degree=1
@@ -47706,8 +47706,8 @@ digraph {
     label="Fininvest S.p.A. (Familie Berlusconi)"
     num_owners=1
     num_owners_weighted=1.0000
-    num_medias=38
-    num_medias_weighted=13.6329
+    num_medias=34
+    num_medias_weighted=12.1631
     name="5e5901c8-6ef8-4ea0-abff-097a0598557b"
     in_degree=1
     out_degree=1
@@ -48054,8 +48054,8 @@ digraph {
     label="Fix-Bähre, Sarah"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=2
-    num_medias_weighted=0.0001
+    num_medias=0
+    num_medias_weighted=0.0000
     name="6992f3db-e957-442c-bdb9-675d65c311e0"
     in_degree=0
     out_degree=1
@@ -64294,7 +64294,7 @@ digraph {
     num_medias_weighted=0.0000
     name="6b0965b0-cafe-49ed-b956-d05d4be2f6f5"
     in_degree=0
-    out_degree=0
+    out_degree=1
   ];
   5358 [
     type=print
@@ -67386,11 +67386,11 @@ digraph {
     label="Hoffmann, Hermann-Josef"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=2
+    num_medias=0
     num_medias_weighted=0.0000
     name="698deacf-27e2-4767-be3f-38c5ff8c4a26"
     in_degree=0
-    out_degree=1
+    out_degree=2
   ];
   5616 [
     type=shareholder
@@ -75762,7 +75762,7 @@ digraph {
     label="Kappa-Stiftung"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=2
+    num_medias=0
     num_medias_weighted=0.0000
     name="69734b05-6cf3-464e-8280-0e9c3f502760"
     in_degree=0
@@ -88156,8 +88156,8 @@ digraph {
     type=shareholder
     state=active
     label="Lokalfunk Siegen Beteiligungsgesellschaft mbH & Co. KG"
-    num_owners=26
-    num_owners_weighted=7.8448
+    num_owners=24
+    num_owners_weighted=7.1348
     num_medias=2
     num_medias_weighted=1.5000
     name="5be1a6b6-8f90-42fc-9b85-291e5f15af94"
@@ -88168,8 +88168,8 @@ digraph {
     type=shareholder
     state=active
     label="Lokalfunk Siegen Beteiligungsgesellschaft-Verwaltungs-GmbH"
-    num_owners=25
-    num_owners_weighted=6.5776
+    num_owners=23
+    num_owners_weighted=5.8256
     num_medias=2
     num_medias_weighted=0.0000
     name="5f181709-e7c1-44f8-abcc-0fc8f5576dff"
@@ -96762,8 +96762,8 @@ digraph {
     label="MFE MEDIAFOREUROPE N. V."
     num_owners=12
     num_owners_weighted=5.7500
-    num_medias=38
-    num_medias_weighted=28.0513
+    num_medias=34
+    num_medias_weighted=25.0269
     name="5e303067-ee73-4e4c-9496-f3aec4626bc0"
     in_degree=5
     out_degree=2
@@ -98934,11 +98934,11 @@ digraph {
     label="Morgan Stanley & Co. International plc."
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=0
-    num_medias_weighted=0.0000
+    num_medias=3
+    num_medias_weighted=0.0108
     name="6afef0a8-9a94-49d2-8fbc-f19fbb864451"
     in_degree=0
-    out_degree=0
+    out_degree=1
   ];
   8245 [
     type=print
@@ -103158,8 +103158,8 @@ digraph {
     label="Neske, Rainer"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=2
-    num_medias_weighted=0.0001
+    num_medias=0
+    num_medias_weighted=0.0000
     name="6992f3c5-6fad-4f63-94e9-1b0be6f259e0"
     in_degree=0
     out_degree=1
@@ -106588,8 +106588,8 @@ digraph {
     type=radio
     state=active
     label=NOXX
-    num_owners=304
-    num_owners_weighted=23.1704
+    num_owners=302
+    num_owners_weighted=23.1609
     num_medias=0
     num_medias_weighted=0.0000
     name="62e272ee-0473-4dbf-a683-55f2804147a2"
@@ -106780,8 +106780,8 @@ digraph {
     type=shareholder
     state=active
     label="NRW Audio GmbH & Co. KG"
-    num_owners=1176
-    num_owners_weighted=13.4735
+    num_owners=1174
+    num_owners_weighted=13.4721
     num_medias=2
     num_medias_weighted=2.0000
     name="62e77c1e-8d4c-4f03-9965-9f4964d8faec"
@@ -106792,8 +106792,8 @@ digraph {
     type=shareholder
     state=active
     label="NRW Audio Verwaltungs GmbH"
-    num_owners=1176
-    num_owners_weighted=14.4735
+    num_owners=1174
+    num_owners_weighted=14.4721
     num_medias=2
     num_medias_weighted=0.0000
     name="66597352-82de-466f-9c63-48ce93d12587"
@@ -106840,8 +106840,8 @@ digraph {
     type=radio
     state=active
     label=NRW1
-    num_owners=1176
-    num_owners_weighted=14.4735
+    num_owners=1174
+    num_owners_weighted=14.4721
     num_medias=0
     num_medias_weighted=0.0000
     name="62e778b5-2d67-4da9-b14a-0e7d26fdacd6"
@@ -107898,8 +107898,8 @@ digraph {
     label="Oesterle, Dr. Fritz"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=2
-    num_medias_weighted=0.0001
+    num_medias=0
+    num_medias_weighted=0.0000
     name="6992f3b0-d94d-4dc9-9fb8-8d80c35bf015"
     in_degree=0
     out_degree=1
@@ -111222,8 +111222,8 @@ digraph {
     label="PEG Vivendi"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=38
-    num_medias_weighted=0.0364
+    num_medias=34
+    num_medias_weighted=0.0325
     name="60e58d73-8ac5-4f0b-af28-791ed119cab4"
     in_degree=0
     out_degree=1
@@ -112686,8 +112686,8 @@ digraph {
     label="Pinault, François-Henri"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=3
-    num_medias_weighted=0.0463
+    num_medias=0
+    num_medias_weighted=0.0000
     name="5be1a6b6-a453-450b-988e-12aa1527575e"
     in_degree=0
     out_degree=1
@@ -114664,8 +114664,8 @@ digraph {
     type=shareholder
     state=active
     label="Pressefunk Nordrhein-Westfalen Beteiligungsgesellschaft mbH"
-    num_owners=302
-    num_owners_weighted=35.1871
+    num_owners=300
+    num_owners_weighted=35.1711
     num_medias=7
     num_medias_weighted=0.0000
     name="5ef5c487-6b96-42e6-8302-e0489a10d9e4"
@@ -114676,8 +114676,8 @@ digraph {
     type=shareholder
     state=active
     label="Pressefunk Nordrhein-Westfalen GmbH & Co. KG"
-    num_owners=302
-    num_owners_weighted=26.8422
+    num_owners=300
+    num_owners_weighted=26.8262
     num_medias=7
     num_medias_weighted=3.1170
     name="5be1a6b6-8c11-4526-af08-275ec93dea8b"
@@ -115722,8 +115722,8 @@ digraph {
     label="ProSiebenSat.1 Media SE"
     num_owners=15
     num_owners_weighted=7.3476
-    num_medias=38
-    num_medias_weighted=37.1000
+    num_medias=34
+    num_medias_weighted=33.1000
     name="5be1a6b6-c403-468d-8ebc-b75baf6ebe76"
     in_degree=3
     out_degree=6
@@ -116013,7 +116013,7 @@ digraph {
     num_medias=3
     num_medias_weighted=0.1596
     name="5be1a6b6-f4dc-408b-8b70-0589d25a76c7"
-    in_degree=4
+    in_degree=5
     out_degree=1
   ];
   9668 [
@@ -116166,7 +116166,7 @@ digraph {
     label="PVG Beteiligungs-GmbH"
     num_owners=8
     num_owners_weighted=6.0166
-    num_medias=2
+    num_medias=0
     num_medias_weighted=0.0000
     name="698b606e-6b7c-404d-9ba0-0e0deb1e0110"
     in_degree=1
@@ -116178,7 +116178,7 @@ digraph {
     label="PVG Geschäftsführungs- und Verwaltungs-GmbH"
     num_owners=12
     num_owners_weighted=4.9281
-    num_medias=2
+    num_medias=0
     num_medias_weighted=0.0000
     name="698b6050-0f97-4e93-bc2e-bf4435f85817"
     in_degree=2
@@ -116190,7 +116190,7 @@ digraph {
     label="PVG Geschäftsführungs-KG"
     num_owners=12
     num_owners_weighted=2.0000
-    num_medias=2
+    num_medias=0
     num_medias_weighted=0.0000
     name="69734b29-e059-498d-8068-4a4b3a161340"
     in_degree=3
@@ -120592,8 +120592,8 @@ digraph {
     type=radio
     state=active
     label="radio NRW"
-    num_owners=304
-    num_owners_weighted=23.1704
+    num_owners=302
+    num_owners_weighted=23.1609
     num_medias=0
     num_medias_weighted=0.0000
     name="5be1a6b1-b0e7-48ce-95b6-4559069a438b"
@@ -120604,8 +120604,8 @@ digraph {
     type=shareholder
     state=active
     label="radio NRW GmbH"
-    num_owners=303
-    num_owners_weighted=22.1704
+    num_owners=301
+    num_owners_weighted=22.1609
     num_medias=7
     num_medias_weighted=5.2830
     name="5be1a6b6-4e8f-44fd-b055-21d0337b962b"
@@ -121552,8 +121552,8 @@ digraph {
     type=radio
     state=active
     label="Radio Siegen"
-    num_owners=33
-    num_owners_weighted=11.1336
+    num_owners=31
+    num_owners_weighted=10.6011
     num_medias=0
     num_medias_weighted=0.0000
     name="5be1a6b1-9cfa-4695-acaa-068be80974c8"
@@ -121564,8 +121564,8 @@ digraph {
     type=shareholder
     state=active
     label="Radio Siegen Betriebsgesellschaft mbH & Co. KG"
-    num_owners=32
-    num_owners_weighted=10.1336
+    num_owners=30
+    num_owners_weighted=9.6011
     num_medias=2
     num_medias_weighted=2.0000
     name="5be1a6b6-2881-47fa-9aff-4183c88398dd"
@@ -121576,8 +121576,8 @@ digraph {
     type=shareholder
     state=active
     label="Radio Siegen Betriebsgesellschaft-Verwaltungs-GmbH"
-    num_owners=27
-    num_owners_weighted=8.8448
+    num_owners=25
+    num_owners_weighted=8.1348
     num_medias=2
     num_medias_weighted=0.0000
     name="5f1816c7-3cf8-43f1-ad26-0b2d49f5f545"
@@ -124194,11 +124194,11 @@ digraph {
     label="Reger, Dr. Gerald"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=2
+    num_medias=0
     num_medias_weighted=0.0000
     name="68f8ca3a-4524-4ad7-a6df-a9c5ddc4ccf8"
     in_degree=0
-    out_degree=1
+    out_degree=3
   ];
   10350 [
     type=print
@@ -126774,8 +126774,8 @@ digraph {
     label="Riedener, Urs"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=2
-    num_medias_weighted=0.0001
+    num_medias=0
+    num_medias_weighted=0.0000
     name="6992f38f-6800-4145-af34-b4f0e96670e5"
     in_degree=0
     out_degree=1
@@ -128466,8 +128466,8 @@ digraph {
     label="Rosint GmbH"
     num_owners=1
     num_owners_weighted=1.0000
-    num_medias=2
-    num_medias_weighted=0.4208
+    num_medias=0
+    num_medias_weighted=0.0000
     name="698def38-57fb-4e7e-99ba-657a4bf06e71"
     in_degree=1
     out_degree=2
@@ -132892,10 +132892,10 @@ digraph {
     type=shareholder
     state=active
     label="SB Dienstleistung KG"
-    num_owners=31
+    num_owners=32
     num_owners_weighted=3.0000
-    num_medias=2
-    num_medias_weighted=0.8420
+    num_medias=0
+    num_medias_weighted=0.0000
     name="69734b67-1b84-464f-8f8c-8b4c4ef041a9"
     in_degree=4
     out_degree=2
@@ -132904,9 +132904,9 @@ digraph {
     type=shareholder
     state=active
     label="SB Dienstleistung Verwaltungs-GmbH"
-    num_owners=31
+    num_owners=32
     num_owners_weighted=3.9400
-    num_medias=2
+    num_medias=0
     num_medias_weighted=0.0000
     name="698b5df7-cc6c-4f71-af27-897c1ed21b74"
     in_degree=2
@@ -132916,12 +132916,12 @@ digraph {
     type=shareholder
     state=active
     label="SB Verwaltungs-GmbH"
-    num_owners=27
-    num_owners_weighted=4.9229
-    num_medias=2
+    num_owners=28
+    num_owners_weighted=4.9234
+    num_medias=0
     num_medias_weighted=0.0000
     name="698df011-48b8-4584-88c0-cf099bf12802"
-    in_degree=1
+    in_degree=2
     out_degree=2
   ];
   11077 [
@@ -132930,11 +132930,11 @@ digraph {
     label="SB-Stiftung"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=2
+    num_medias=0
     num_medias_weighted=0.0000
     name="698defdf-d495-430c-bf16-31fc1fd0f5e1"
     in_degree=0
-    out_degree=1
+    out_degree=2
   ];
   11078 [
     type=shareholder
@@ -135774,8 +135774,8 @@ digraph {
     label="Schreiber, Jürgen"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=2
-    num_medias_weighted=0.0001
+    num_medias=0
+    num_medias_weighted=0.0000
     name="6992f379-953d-4cd9-816d-240a579d948f"
     in_degree=0
     out_degree=1
@@ -136432,22 +136432,22 @@ digraph {
     type=shareholder
     state=active
     label="Schwarz Beteiligungs-KG"
-    num_owners=27
+    num_owners=28
     num_owners_weighted=4.0000
-    num_medias=2
+    num_medias=0
     num_medias_weighted=0.0000
     name="698df047-3107-48ca-af6e-fc31aa72ad17"
-    in_degree=6
+    in_degree=8
     out_degree=2
   ];
   11370 [
     type=shareholder
     state=active
     label="Schwarz Corporate Solutions KG"
-    num_owners=32
+    num_owners=33
     num_owners_weighted=8.0000
-    num_medias=2
-    num_medias_weighted=0.8420
+    num_medias=0
+    num_medias_weighted=0.0000
     name="696df46b-3f72-4d9b-83f1-0c2ea6be6005"
     in_degree=3
     out_degree=1
@@ -136456,9 +136456,9 @@ digraph {
     type=shareholder
     state=active
     label="Schwarz Geschäftsführungsgesellschaft mbH"
-    num_owners=15
-    num_owners_weighted=10.1475
-    num_medias=2
+    num_owners=16
+    num_owners_weighted=10.5740
+    num_medias=0
     num_medias_weighted=0.0000
     name="6992f2d7-f248-4ac1-80b1-4d374052c4bb"
     in_degree=1
@@ -136468,7 +136468,7 @@ digraph {
     type=shareholder
     state=active
     label="Schwarz New Ventures GmbH"
-    num_owners=35
+    num_owners=36
     num_owners_weighted=11.0000
     num_medias=2
     num_medias_weighted=0.8420
@@ -136482,22 +136482,22 @@ digraph {
     label="Schwarz New Ventures Holding GmbH"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=0
-    num_medias_weighted=0.0000
+    num_medias=2
+    num_medias_weighted=0.8420
     name="6b09643b-7d6e-4e56-9396-5732accaa13c"
     in_degree=0
-    out_degree=0
+    out_degree=1
   ];
   11374 [
     type=shareholder
     state=active
     label="Schwarz Unternehmenstreuhand KG"
-    num_owners=15
+    num_owners=16
     num_owners_weighted=2.0000
-    num_medias=2
-    num_medias_weighted=0.0004
+    num_medias=0
+    num_medias_weighted=0.0000
     name="698deefe-1af7-4537-b84a-92502f6012a2"
-    in_degree=8
+    in_degree=9
     out_degree=3
   ];
   11375 [
@@ -136518,11 +136518,11 @@ digraph {
     label="Schwarz, Dieter"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=2
+    num_medias=0
     num_medias_weighted=0.0000
     name="68f8c9ba-4d6b-4f50-8d50-1188b9f2a446"
     in_degree=0
-    out_degree=1
+    out_degree=2
   ];
   11377 [
     type=shareholder
@@ -138328,10 +138328,10 @@ digraph {
     type=shareholder
     state=active
     label="SDL Alpha Zweite Beteiligungs-GmbH"
-    num_owners=33
+    num_owners=34
     num_owners_weighted=9.0000
-    num_medias=2
-    num_medias_weighted=0.8420
+    num_medias=0
+    num_medias_weighted=0.0000
     name="6967d847-b4de-4057-a572-d3eac5d9ecdf"
     in_degree=1
     out_degree=1
@@ -138340,13 +138340,13 @@ digraph {
     type=shareholder
     state=active
     label="SDL Lambda Beteiligungs-GmbH"
-    num_owners=34
+    num_owners=35
     num_owners_weighted=10.0000
-    num_medias=2
-    num_medias_weighted=0.8420
+    num_medias=0
+    num_medias_weighted=0.0000
     name="68f7403f-5c84-4592-99d5-fa720068f54f"
     in_degree=1
-    out_degree=1
+    out_degree=0
   ];
   11529 [
     type=shareholder
@@ -139446,11 +139446,11 @@ digraph {
     label="Seven.One Entertainment Group GmbH"
     num_owners=16
     num_owners_weighted=8.3476
-    num_medias=35
-    num_medias_weighted=34.1000
+    num_medias=31
+    num_medias_weighted=30.1000
     name="5ce3ba31-2390-4ab5-8a96-a680d98aec69"
     in_degree=1
-    out_degree=32
+    out_degree=30
   ];
   11621 [
     type=shareholder
@@ -139876,8 +139876,8 @@ digraph {
     type=shareholder
     state=active
     label="Siegener Verlagsgesellschaft mbH"
-    num_owners=5
-    num_owners_weighted=5.0000
+    num_owners=3
+    num_owners_weighted=3.0000
     num_medias=12
     num_medias_weighted=0.0000
     name="5ee36f4e-0f4d-412e-9303-9b88157131ac"
@@ -139888,8 +139888,8 @@ digraph {
     type=print
     state=active
     label="Siegener Zeitung"
-    num_owners=49
-    num_owners_weighted=39.6882
+    num_owners=47
+    num_owners_weighted=38.6882
     num_medias=0
     num_medias_weighted=0.0000
     name="5be1a6b1-b4d9-4888-9c33-2dc0e912541d"
@@ -139900,8 +139900,8 @@ digraph {
     type=shareholder
     state=active
     label="Siegener Zeitung Vorländer + Rothmaler GmbH & Co. KG"
-    num_owners=6
-    num_owners_weighted=3.0000
+    num_owners=4
+    num_owners_weighted=2.0000
     num_medias=12
     num_medias_weighted=4.1149
     name="5be1a6b6-1839-4b80-a72a-59fc952c45c5"
@@ -140286,8 +140286,8 @@ digraph {
     label="Simon Fiduciaria S.p.A. (als Treuhänder)"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=38
-    num_medias_weighted=5.1895
+    num_medias=34
+    num_medias_weighted=4.6300
     name="5e59024e-f14d-4bcc-b302-9231919623dc"
     in_degree=0
     out_degree=1
@@ -141546,8 +141546,8 @@ digraph {
     label="Société Générale"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=38
-    num_medias_weighted=0.0653
+    num_medias=34
+    num_medias_weighted=0.0583
     name="5be1a6b6-d9aa-40d2-a3a4-ac54136202f6"
     in_degree=0
     out_degree=1
@@ -141642,7 +141642,7 @@ digraph {
     label="Sohler, Armin"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=2
+    num_medias=0
     num_medias_weighted=0.0000
     name="68f8c9e8-3f4a-4aee-a469-fafebab8f377"
     in_degree=0
@@ -148650,7 +148650,7 @@ digraph {
     label="Streubesitz an der Dieter Schwarz Stiftung gGmbH"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=2
+    num_medias=0
     num_medias_weighted=0.0000
     name="699dbb68-c8a4-403c-81d0-3f9dae6e37c3"
     in_degree=0
@@ -149094,8 +149094,8 @@ digraph {
     label="Streubesitz an der MFE MEDIAFOREUROPE N. V."
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=38
-    num_medias_weighted=7.1811
+    num_medias=34
+    num_medias_weighted=6.4069
     name="6093bdf7-7900-48a6-8bd8-9174908f1955"
     in_degree=0
     out_degree=1
@@ -149202,8 +149202,8 @@ digraph {
     label="Streubesitz an der ProSiebenSat.1 Media SE"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=38
-    num_medias_weighted=7.0675
+    num_medias=34
+    num_medias_weighted=6.3056
     name="5be1a6b6-dde6-410a-af8a-29b4043c49e9"
     in_degree=0
     out_degree=1
@@ -149550,8 +149550,8 @@ digraph {
     label="Streubesitz an der Vivendi S.A."
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=38
-    num_medias_weighted=0.7443
+    num_medias=34
+    num_medias_weighted=0.6640
     name="60e58cd3-45b9-4311-84e3-1bca5fb91acb"
     in_degree=0
     out_degree=1
@@ -151672,8 +151672,8 @@ digraph {
     type=print
     state=active
     label="SZ am Sonntag"
-    num_owners=49
-    num_owners_weighted=39.6882
+    num_owners=47
+    num_owners_weighted=38.6882
     num_medias=0
     num_medias_weighted=0.0000
     name="68594533-215b-45f7-8b19-6ecd426df2e2"
@@ -163050,11 +163050,11 @@ digraph {
     label="Viessmann Generations Group GmbH & Co. KG"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=0
-    num_medias_weighted=0.0000
+    num_medias=2
+    num_medias_weighted=0.1334
     name="6afdbc9b-813a-4d4e-b7e7-dbe52088e56b"
     in_degree=0
-    out_degree=0
+    out_degree=1
   ];
   13588 [
     type=shareholder
@@ -163065,7 +163065,7 @@ digraph {
     num_medias=2
     num_medias_weighted=0.1334
     name="6af58c77-964d-4abc-82a2-12f9245ee8de"
-    in_degree=0
+    in_degree=1
     out_degree=1
   ];
   13589 [
@@ -163590,8 +163590,8 @@ digraph {
     label="Vivendi S.A."
     num_owners=6
     num_owners_weighted=6.0000
-    num_medias=38
-    num_medias_weighted=1.2343
+    num_medias=34
+    num_medias_weighted=1.1012
     name="5e5901fa-23fb-457f-a85b-a43eafa3e2c1"
     in_degree=6
     out_degree=1
@@ -169653,7 +169653,7 @@ digraph {
     num_medias=3
     num_medias_weighted=3.0000
     name="5be1a6b6-7e2c-4158-b1b8-4bf296693393"
-    in_degree=2
+    in_degree=1
     out_degree=3
   ];
   14138 [
@@ -181672,7 +181672,7 @@ digraph {
     type=online
     state=active
     label="www.dyn.sport"
-    num_owners=51
+    num_owners=52
     num_owners_weighted=11.8505
     num_medias=0
     num_medias_weighted=0.0000
@@ -196264,8 +196264,8 @@ digraph {
     type=online
     state=active
     label="www.noxx.de"
-    num_owners=304
-    num_owners_weighted=23.1704
+    num_owners=302
+    num_owners_weighted=23.1609
     num_medias=0
     num_medias_weighted=0.0000
     name="619e5343-537e-46b2-9c90-53a732ba5415"
@@ -196420,8 +196420,8 @@ digraph {
     type=online
     state=active
     label="www.nrw1.de"
-    num_owners=1176
-    num_owners_weighted=14.4735
+    num_owners=1174
+    num_owners_weighted=14.4721
     num_medias=0
     num_medias_weighted=0.0000
     name="6659718d-02c8-454c-af17-0f9e85baddcc"
@@ -199948,8 +199948,8 @@ digraph {
     type=online
     state=active
     label="www.radiomixtape.de"
-    num_owners=304
-    num_owners_weighted=23.1704
+    num_owners=302
+    num_owners_weighted=23.1609
     num_medias=0
     num_medias_weighted=0.0000
     name="698b1a2c-f6ee-40e0-a96f-c85916723483"
@@ -200032,8 +200032,8 @@ digraph {
     type=online
     state=active
     label="www.radionrw.de"
-    num_owners=304
-    num_owners_weighted=23.1704
+    num_owners=302
+    num_owners_weighted=23.1609
     num_medias=0
     num_medias_weighted=0.0000
     name="5c3df421-de6c-4bca-a8e7-2695d5dd1644"
@@ -200236,8 +200236,8 @@ digraph {
     type=online
     state=active
     label="www.radiosiegen.de"
-    num_owners=33
-    num_owners_weighted=11.1336
+    num_owners=31
+    num_owners_weighted=10.6011
     num_medias=0
     num_medias_weighted=0.0000
     name="5f1815fa-c1bc-4f18-b408-adbba598d665"
@@ -200474,14 +200474,14 @@ digraph {
   ];
   16706 [
     type=online
-    state=active
+    state=archived
     label="www.ranaktive.de"
-    num_owners=17
-    num_owners_weighted=9.3476
+    num_owners=0
+    num_owners_weighted=0.0000
     num_medias=0
     num_medias_weighted=0.0000
     name="6391b820-f01b-4067-97bb-e8f6a2b743ff"
-    in_degree=1
+    in_degree=0
     out_degree=0
   ];
   16707 [
@@ -203560,8 +203560,8 @@ digraph {
     type=online
     state=active
     label="www.siegener-zeitung.de"
-    num_owners=49
-    num_owners_weighted=39.6882
+    num_owners=47
+    num_owners_weighted=38.6882
     num_medias=0
     num_medias_weighted=0.0000
     name="5be1a6b1-2ab6-487c-91c8-837cf516373c"
@@ -212790,8 +212790,8 @@ digraph {
     label="Zeha GmbH"
     num_owners=1
     num_owners_weighted=1.0000
-    num_medias=2
-    num_medias_weighted=0.4208
+    num_medias=0
+    num_medias_weighted=0.0000
     name="698def28-8857-48ac-bfdc-0ee0099f6c2b"
     in_degree=1
     out_degree=2
@@ -215853,6 +215853,10 @@ digraph {
     weight=100
     type=operates
   ];
+  491 -> 9667 [
+    weight=30.09
+    type=owns
+  ];
   496 -> 5344 [
     weight=1
     type=owns
@@ -216419,10 +216423,6 @@ digraph {
   ];
   664 -> 6392 [
     weight=40.9
-    type=owns
-  ];
-  664 -> 9667 [
-    weight=29
     type=owns
   ];
   666 -> 813 [
@@ -226122,7 +226122,7 @@ digraph {
     type=owns
   ];
   2731 -> 11374 [
-    weight=28.57
+    weight=14.29
     type=owns
   ];
   2732 -> 8004 [
@@ -237709,6 +237709,10 @@ digraph {
     weight=100
     type=operates
   ];
+  5357 -> 11374 [
+    weight=14.29
+    type=owns
+  ];
   5360 -> 5361 [
     weight=1
     type=owns
@@ -238739,6 +238743,10 @@ digraph {
   ];
   5613 -> 4571 [
     weight=18.375
+    type=owns
+  ];
+  5615 -> 2731 [
+    weight=33.06
     type=owns
   ];
   5615 -> 9681 [
@@ -249869,6 +249877,10 @@ digraph {
     weight=9.8
     type=owns
   ];
+  8244 -> 9667 [
+    weight=6.79
+    type=owns
+  ];
   8247 -> 2082 [
     weight=100
     type=operates
@@ -260253,7 +260265,15 @@ digraph {
     weight=9
     type=owns
   ];
+  10349 -> 2731 [
+    weight=33.06
+    type=owns
+  ];
   10349 -> 11075 [
+    weight=51
+    type=owns
+  ];
+  10349 -> 11076 [
     weight=51
     type=owns
   ];
@@ -264605,6 +264625,10 @@ digraph {
     weight=1
     type=owns
   ];
+  11077 -> 11369 [
+    weight=1
+    type=owns
+  ];
   11078 -> 10201 [
     weight=1
     type=owns
@@ -265745,6 +265769,10 @@ digraph {
     weight=42.1
     type=owns
   ];
+  11373 -> 11372 [
+    weight=100
+    type=owns
+  ];
   11374 -> 2317 [
     weight=1
     type=owns
@@ -265762,6 +265790,10 @@ digraph {
     type=owns
   ];
   11376 -> 9682 [
+    weight=1
+    type=owns
+  ];
+  11376 -> 11369 [
     weight=1
     type=owns
   ];
@@ -266473,10 +266505,6 @@ digraph {
     weight=100
     type=owns
   ];
-  11528 -> 11372 [
-    weight=100
-    type=owns
-  ];
   11529 -> 12701 [
     weight=1
     type=owns
@@ -266829,10 +266857,6 @@ digraph {
     weight=100
     type=owns
   ];
-  11620 -> 14137 [
-    weight=100
-    type=owns
-  ];
   11620 -> 6191 [
     weight=100
     type=operates
@@ -266922,10 +266946,6 @@ digraph {
     type=operates
   ];
   11620 -> 16704 [
-    weight=100
-    type=operates
-  ];
-  11620 -> 16706 [
     weight=100
     type=operates
   ];
@@ -275264,6 +275284,10 @@ digraph {
   13580 -> 16247 [
     weight=100
     type=operates
+  ];
+  13587 -> 13588 [
+    weight=100
+    type=owns
   ];
   13588 -> 3884 [
     weight=6.67

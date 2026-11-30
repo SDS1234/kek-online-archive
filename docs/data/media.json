@@ -1243,7 +1243,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-10T14:12:24.688Z",
+    "controlDate": "2026-11-30T10:28:46.880Z",
     "state": "active"
   },
   {
@@ -4904,7 +4904,7 @@
     "rfStatewide": false,
     "name": "Wendlinger Zeitung",
     "type": "print",
-    "controlDate": "2026-06-10T12:22:42.475Z",
+    "controlDate": "2026-11-30T10:00:55.187Z",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
       "name": "Online Medienangebot",
@@ -4932,7 +4932,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-10T12:23:32.426Z",
+    "controlDate": "2026-11-30T10:01:26.925Z",
     "state": "active"
   },
   {
@@ -6998,7 +6998,7 @@
     "name": "www.extra-wochenende.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-09-17T09:09:00.603Z",
+    "controlDate": "2026-11-30T10:01:03.811Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -23169,7 +23169,7 @@
     "rfStatewide": false,
     "name": "ver.di Publik",
     "type": "print",
-    "controlDate": "2026-06-10T12:28:08.909Z",
+    "controlDate": "2026-11-30T10:03:34.759Z",
     "pressKind": "sonstige",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -23224,7 +23224,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-10T12:28:52.352Z",
+    "controlDate": "2026-11-30T10:03:41.059Z",
     "state": "active"
   },
   {
@@ -31740,7 +31740,7 @@
     "name": "www.galileo.tv",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-10T13:06:55.783Z",
+    "controlDate": "2026-11-30T10:08:56.905Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -31913,7 +31913,7 @@
     "name": "www.radiopaloma.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-10T14:53:46.912Z",
+    "controlDate": "2026-11-30T10:47:35.429Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -33092,7 +33092,7 @@
     "name": "www.prosieben.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-10T13:08:19.269Z",
+    "controlDate": "2026-11-30T10:11:57.164Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -34946,7 +34946,7 @@
     "name": "www.ran.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-10T13:08:50.323Z",
+    "controlDate": "2026-11-30T10:12:42.920Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -35720,7 +35720,7 @@
     "name": "www.joyn.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-10T13:07:25.846Z",
+    "controlDate": "2026-11-30T10:10:47.997Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -39211,7 +39211,7 @@
     "name": "www.kabeleins.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-10T13:07:37.260Z",
+    "controlDate": "2026-11-30T10:11:04.851Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -40666,7 +40666,7 @@
     "name": "www.sat1gold.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-10T13:09:40.259Z",
+    "controlDate": "2026-11-30T10:15:18.103Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -40772,7 +40772,7 @@
     "name": "www.sat1emotions.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-10T13:09:32.055Z",
+    "controlDate": "2026-11-30T10:15:09.146Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -41200,7 +41200,7 @@
     "name": "www.prosiebenfun.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-10T13:08:30.890Z",
+    "controlDate": "2026-11-30T10:12:14.325Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -42542,7 +42542,7 @@
     "name": "Wirtschaft regional",
     "rfPublicPrivate": false,
     "type": "print",
-    "controlDate": "2026-11-27T17:45:00.258Z",
+    "controlDate": "2026-11-30T09:51:22.373Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -44388,7 +44388,7 @@
     "name": "www.lausitzwelle.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-10T12:32:22.664Z",
+    "controlDate": "2026-11-30T10:06:32.796Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -49352,7 +49352,7 @@
     "name": "www.prosiebenmaxx.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-10T13:08:41.018Z",
+    "controlDate": "2026-11-30T10:12:26.569Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -63531,7 +63531,7 @@
     "name": "www.silverline.tv",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-10T14:58:46.327Z",
+    "controlDate": "2026-11-30T10:48:13.618Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -66077,7 +66077,7 @@
     "name": "www.newstime.joyn.de/themen/sat1-bayern",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-11-19T11:40:16.425Z",
+    "controlDate": "2026-11-30T10:11:40.389Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -75729,7 +75729,7 @@
     "rfStatewide": false,
     "name": "Siegener Zeitung",
     "type": "print",
-    "controlDate": "2026-06-10T14:12:13.975Z",
+    "controlDate": "2026-11-30T10:28:37.287Z",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
       "name": "Online Medienangebot",
@@ -91367,7 +91367,7 @@
     "rfStatewide": false,
     "name": "Zuhause wohnen",
     "type": "print",
-    "controlDate": "2026-06-10T12:09:15.960Z",
+    "controlDate": "2026-11-30T09:48:03.634Z",
     "pressKind": "Wohnen",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -111510,7 +111510,7 @@
     "rfStatewide": false,
     "name": "Nürtinger Zeitung",
     "type": "print",
-    "controlDate": "2026-06-10T12:22:33.547Z",
+    "controlDate": "2026-11-30T10:00:46.827Z",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
       "name": "Online Medienangebot",
@@ -113895,7 +113895,7 @@
     "rfStatewide": false,
     "name": "selber machen",
     "type": "print",
-    "controlDate": "2026-06-10T12:09:23.706Z",
+    "controlDate": "2026-11-30T09:48:13.992Z",
     "pressKind": "Do-It-Yourself",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -113921,7 +113921,7 @@
     "rfStatewide": false,
     "name": "Living & More",
     "type": "print",
-    "controlDate": "2026-06-10T12:08:57.407Z",
+    "controlDate": "2026-11-30T09:47:48.498Z",
     "pressKind": "Wohnen",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -117918,7 +117918,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-10T13:09:50.370Z",
+    "controlDate": "2026-11-30T10:15:29.738Z",
     "state": "active"
   },
   {
@@ -119570,7 +119570,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-10T12:10:20.030Z",
+    "controlDate": "2026-11-30T09:50:48.978Z",
     "state": "active"
   },
   {
@@ -125508,7 +125508,7 @@
     "name": "www.sat1.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-10T13:09:11.545Z",
+    "controlDate": "2026-11-30T10:14:56.461Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -127012,7 +127012,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-10T12:10:05.058Z",
+    "controlDate": "2026-11-30T09:50:33.762Z",
     "state": "active"
   },
   {
@@ -127048,7 +127048,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-10T12:09:58.189Z",
+    "controlDate": "2026-11-30T09:50:20.915Z",
     "state": "active"
   },
   {
@@ -127087,7 +127087,7 @@
     "rfStatewide": false,
     "name": "Selbst gemacht",
     "type": "print",
-    "controlDate": "2026-06-10T12:09:07.128Z",
+    "controlDate": "2026-11-30T09:47:56.472Z",
     "pressKind": "Do-It-Yourself",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -127140,7 +127140,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-10T12:10:14.205Z",
+    "controlDate": "2026-11-30T09:50:41.891Z",
     "state": "active"
   },
   {
@@ -142410,7 +142410,7 @@
     "name": "www.kabeleinsdoku.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-10T13:07:57.243Z",
+    "controlDate": "2026-11-30T10:11:25.044Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -155198,7 +155198,7 @@
     "name": "www.kabeleinsclassics.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-10T13:07:46.068Z",
+    "controlDate": "2026-11-30T10:11:15.268Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -155464,7 +155464,7 @@
     "name": "www.gewinnarena.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-10T13:07:11.879Z",
+    "controlDate": "2026-11-30T10:10:30.472Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -159796,7 +159796,7 @@
     "name": "www.nplus-nuertingen.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-10T12:23:25.305Z",
+    "controlDate": "2026-11-30T10:01:17.503Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -164754,7 +164754,7 @@
     "name": "www.swa-siegerland.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-10T14:13:42.470Z",
+    "controlDate": "2026-11-30T10:31:00.739Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -165314,7 +165314,7 @@
     }
   },
   {
-    "state": "active",
+    "state": "archived",
     "squuid": "6391b820-f01b-4067-97bb-e8f6a2b743ff",
     "organization": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -172688,7 +172688,7 @@
     "name": "SZ am Sonntag",
     "rfPublicPrivate": false,
     "type": "print",
-    "controlDate": "2026-06-10T14:12:01.045Z",
+    "controlDate": "2026-11-30T10:28:27.697Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",

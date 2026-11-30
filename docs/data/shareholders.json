@@ -2985,13 +2985,9 @@
     "limitedPartnership": true,
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -14640,7 +14636,7 @@
     "squuid": "5e303067-ee73-4e4c-9496-f3aec4626bc0",
     "name": "MFE MEDIAFOREUROPE N. V.",
     "state": "active",
-    "controlDate": "2026-11-10T15:45:29.195Z",
+    "controlDate": "2026-11-30T10:49:51.655Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -15502,7 +15498,7 @@
     "squuid": "5be1a6b6-bbd0-40b0-afd9-102bbdfb8eaf",
     "name": "Silverline Television AG",
     "state": "active",
-    "controlDate": "2026-06-10T14:57:51.923Z",
+    "controlDate": "2026-11-30T10:48:06.140Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -24965,7 +24961,7 @@
     "squuid": "5be1a6b6-d37e-4bc1-afed-a58e7e365862",
     "name": "SGS Rundfunkgesellschaft mbH",
     "state": "active",
-    "controlDate": "2026-06-10T12:32:07.675Z",
+    "controlDate": "2026-11-30T10:06:25.948Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -28214,7 +28210,7 @@
     "squuid": "5cb87d7c-d2ca-4f9d-8cb6-262f152e4247",
     "name": "Sigmund Scherdel GmbH & Co. KG",
     "state": "active",
-    "controlDate": "2026-11-26T15:48:53.515Z",
+    "controlDate": "2026-11-30T10:42:32.183Z",
     "limitedPartnership": true,
     "organizations": [
       {
@@ -29676,7 +29672,7 @@
     "squuid": "60420ebe-9209-448c-99a1-081c5856ecee",
     "name": "SIGNAL IDUNA Lebensversicherung a. G.",
     "state": "active",
-    "controlDate": "2024-07-09T16:07:14.871Z",
+    "controlDate": "2026-11-30T10:43:53.822Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -29735,7 +29731,7 @@
     "squuid": "60420eda-1252-43de-9b4b-caf77c59edae",
     "name": "SIGNAL IDUNA Unfallversicherung a. G.",
     "state": "active",
-    "controlDate": "2024-07-09T16:07:19.798Z",
+    "controlDate": "2026-11-30T10:43:59.790Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -29869,7 +29865,7 @@
     "squuid": "60420efa-02ed-4cf0-868d-f04e6ab60a92",
     "name": "SIGNAL IDUNA Krankenversicherung a. G.",
     "state": "active",
-    "controlDate": "2024-07-09T16:07:25.226Z",
+    "controlDate": "2026-11-30T10:43:48.656Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -50978,13 +50974,9 @@
     "limitedPartnership": true,
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -51023,13 +51015,9 @@
     "limitedPartnership": true,
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -51309,13 +51297,9 @@
     "state": "active",
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -55163,7 +55147,7 @@
     "squuid": "5ee0f205-2e6d-4603-ac11-10c73f369e4a",
     "name": "Senner-Druck Beteiligungs-GmbH",
     "state": "active",
-    "controlDate": "2026-06-10T12:18:31.589Z",
+    "controlDate": "2026-11-30T09:56:52.529Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -55855,7 +55839,7 @@
     "squuid": "5ef1f820-bfc2-45af-b8cd-827e56db13ba",
     "name": "Service-GmbH Bau-Ausbau",
     "state": "active",
-    "controlDate": "2026-06-10T12:29:59.053Z",
+    "controlDate": "2026-11-30T10:04:32.675Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -72794,7 +72778,7 @@
     "squuid": "5be1a6b6-e7a0-4843-9de6-cd619e31fd80",
     "name": "Silvacast GmbH",
     "state": "active",
-    "controlDate": "2026-06-10T14:53:39.159Z",
+    "controlDate": "2026-11-30T10:46:44.695Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -73696,7 +73680,7 @@
     "squuid": "5be1a6b6-1a7d-49ff-b030-abcd5e816268",
     "name": "Siebe Ostendorp GmbH",
     "state": "active",
-    "controlDate": "2026-06-10T14:00:31.030Z",
+    "controlDate": "2026-11-30T10:20:17.359Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -82433,7 +82417,7 @@
     "name": "Siegener Zeitung Vorländer + Rothmaler GmbH & Co. KG",
     "limitedPartnership": true,
     "squuid": "5be1a6b6-1839-4b80-a72a-59fc952c45c5",
-    "controlDate": "2026-06-10T14:10:49.454Z",
+    "controlDate": "2026-11-30T10:28:08.825Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -145481,13 +145465,9 @@
     "limitedPartnership": true,
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -145621,13 +145601,9 @@
     "state": "active",
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -145639,13 +145615,9 @@
     "controlDate": "2026-11-26T13:32:10.433Z",
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -145893,13 +145865,9 @@
     "controlDate": "2026-11-19T13:45:40.703Z",
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -145911,13 +145879,9 @@
     "controlDate": "2026-11-19T13:45:04.615Z",
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -146435,13 +146399,9 @@
     "controlDate": "2026-10-05T09:58:25.394Z",
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -146617,13 +146577,9 @@
     "state": "active",
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -146784,13 +146740,9 @@
     "limitedPartnership": true,
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -146816,13 +146768,9 @@
     "controlDate": "2026-06-15T15:13:22.363Z",
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -147298,13 +147246,9 @@
     "limitedPartnership": true,
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -147343,13 +147287,9 @@
     "controlDate": "2026-11-25T10:06:53.070Z",
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -147361,13 +147301,9 @@
     "controlDate": "2026-10-05T11:21:45.389Z",
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -147482,13 +147418,9 @@
     "controlDate": "2026-02-16T09:34:00.625Z",
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -147513,13 +147445,9 @@
     "controlDate": "2026-11-26T13:33:42.974Z",
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -147870,7 +147798,7 @@
     "squuid": "60250848-693e-4d8b-b0f9-cc75beb3d6a8",
     "name": "SIGNAL IDUNA Holding AG",
     "state": "active",
-    "controlDate": "2026-06-10T14:51:26.084Z",
+    "controlDate": "2026-11-30T10:43:42.787Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -148005,13 +147933,9 @@
     "controlDate": "2026-10-05T11:20:39.776Z",
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -148537,13 +148461,9 @@
     "state": "active",
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -148943,13 +148863,9 @@
     "state": "active",
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -150199,13 +150115,9 @@
     "state": "active",
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -150216,13 +150128,9 @@
     "state": "active",
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -150233,13 +150141,9 @@
     "state": "active",
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -150250,13 +150154,9 @@
     "state": "active",
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -150268,13 +150168,9 @@
     "controlDate": "2026-11-27T11:02:57.342Z",
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -150316,13 +150212,9 @@
     "state": "active",
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -150333,13 +150225,9 @@
     "state": "active",
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -150568,9 +150456,13 @@
     "state": "active",
     "organizations": [
       {
-        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
-        "name": "GGS",
-        "fullName": "Gemeinsame Geschaeftsstelle",
+        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
+        "name": "KEK",
+        "type": "organization"
+      },
+      {
+        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
+        "name": "DL",
         "type": "organization"
       }
     ]
@@ -151002,9 +150894,13 @@
     "state": "active",
     "organizations": [
       {
-        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
-        "name": "GGS",
-        "fullName": "Gemeinsame Geschaeftsstelle",
+        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
+        "name": "KEK",
+        "type": "organization"
+      },
+      {
+        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
+        "name": "DL",
         "type": "organization"
       }
     ]
@@ -152311,13 +152207,9 @@
     "state": "active",
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -152328,13 +152220,9 @@
     "state": "active",
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -156704,7 +156592,7 @@
     "squuid": "5d39863b-6136-4842-8352-3cfe9c1b9aa0",
     "name": "Sennebogen Maschinenfabrik GmbH",
     "state": "active",
-    "controlDate": "2026-06-10T12:13:33.488Z",
+    "controlDate": "2026-11-30T09:54:14.556Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -156852,7 +156740,7 @@
     "squuid": "5d3986b8-dc84-4f38-86af-f727f5fb7bc5",
     "name": "Sennebogen Erich Holding GmbH & Co. KG",
     "state": "active",
-    "controlDate": "2026-06-10T12:14:09.681Z",
+    "controlDate": "2026-11-30T09:54:05.486Z",
     "limitedPartnership": true,
     "organizations": [
       {
@@ -161980,13 +161868,9 @@
     "controlDate": "2026-11-27T15:45:28.873Z",
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -163117,7 +163001,7 @@
     "squuid": "5ebbad51-cab3-48f3-9de6-7b557b03d719",
     "name": "Senn Verwaltungsgesellschaft mit beschränkter Haftung",
     "state": "active",
-    "controlDate": "2026-06-10T12:13:06.691Z",
+    "controlDate": "2026-11-30T09:53:31.866Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -164543,7 +164427,7 @@
     "squuid": "5ce3ba31-2390-4ab5-8a96-a680d98aec69",
     "name": "Seven.One Entertainment Group GmbH",
     "state": "active",
-    "controlDate": "2026-06-10T12:58:04.206Z",
+    "controlDate": "2026-11-30T10:10:20.519Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -164771,15 +164655,6 @@
         "held": {
           "squuid": "5c4f0e32-1c99-426b-9e8b-6d8d2b588120",
           "name": "www.ran.de"
-        }
-      },
-      {
-        "squuid": "68be943a-16eb-4b06-9207-bf079caca28f",
-        "type": "operate",
-        "state": "active",
-        "held": {
-          "squuid": "6391b820-f01b-4067-97bb-e8f6a2b743ff",
-          "name": "www.ranaktive.de"
         }
       },
       {
@@ -166803,13 +166678,9 @@
     "state": "active",
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -166820,13 +166691,9 @@
     "state": "active",
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -166936,13 +166803,9 @@
     "state": "active",
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -168026,7 +167889,7 @@
   },
   {
     "squuid": "5f0c5080-b258-409b-930f-31c3d405a74e",
-    "name": "Erbengemeinschaft Erich Schneegass (Manfred Schneegass, Heidi Bartel)",
+    "name": "Erbengemeinschaft Erich Schneegass (Manfred Schneegass, Alexander Matthias Bartel)",
     "state": "active",
     "organizations": [
       {
@@ -176151,7 +176014,7 @@
     "squuid": "5ebe9122-c49a-4dca-b17b-a465184904a4",
     "name": "shz Verwaltungs GmbH",
     "state": "active",
-    "controlDate": "2026-06-10T13:13:12.879Z",
+    "controlDate": "2026-11-30T10:18:37.912Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -176390,13 +176253,9 @@
     "controlDate": "2026-11-27T15:42:53.878Z",
     "organizations": [
       {
-        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-        "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -176733,7 +176592,7 @@
     "squuid": "5d306b21-825e-4e21-9c40-d2838e993a28",
     "name": "SIGNA Holding GmbH",
     "state": "active",
-    "controlDate": "2026-06-10T14:50:51.340Z",
+    "controlDate": "2026-11-30T10:42:59.705Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -179835,7 +179694,7 @@
     "squuid": "621ccec2-7b9d-4f38-b1fa-b46258ed8d94",
     "name": "Siebert Vermögensverwaltung GmbH",
     "state": "active",
-    "controlDate": "2026-06-10T14:00:57.223Z",
+    "controlDate": "2026-11-30T10:20:31.739Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -191734,7 +191593,7 @@
     "squuid": "5f69bc5d-b011-4f36-9f27-1dd656420f87",
     "name": "Silchester International Investors LLP",
     "state": "active",
-    "controlDate": "2026-06-10T14:52:11.762Z",
+    "controlDate": "2026-11-30T10:44:37.604Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -196627,7 +196486,7 @@
     "squuid": "5d3837f6-a6bc-466a-9324-16b74cb3e6da",
     "name": "SERC Wild Wings Vermarktungs- und Betriebs GmbH",
     "state": "active",
-    "controlDate": "2026-06-10T12:24:39.504Z",
+    "controlDate": "2026-11-30T10:03:14.641Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -198705,7 +198564,7 @@
     "squuid": "5e59024e-f14d-4bcc-b302-9231919623dc",
     "name": "Simon Fiduciaria S.p.A. (als Treuhänder)",
     "state": "active",
-    "controlDate": "2026-06-10T15:02:39.207Z",
+    "controlDate": "2026-11-30T10:48:39.696Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -201481,7 +201340,7 @@
     "squuid": "6683ffb0-5e8d-463f-ad34-7a1a2b5a89e1",
     "name": "SIGNA Medien GmbH",
     "state": "active",
-    "controlDate": "2026-06-10T14:51:08.251Z",
+    "controlDate": "2026-11-30T10:43:14.582Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -220311,7 +220170,7 @@
     "squuid": "5be1a6b6-ae06-4c4d-82a3-7272c26b2012",
     "name": "Sigert Verlag GmbH",
     "state": "active",
-    "controlDate": "2026-06-10T14:35:24.593Z",
+    "controlDate": "2026-11-30T10:37:24.092Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -229151,7 +229010,7 @@
     "squuid": "5be1a6b6-e299-4cb4-a84a-a2be3abd7f94",
     "name": "Senner Medien GmbH & Co KG",
     "state": "active",
-    "controlDate": "2026-06-10T12:16:02.501Z",
+    "controlDate": "2026-11-30T09:56:20.230Z",
     "limitedPartnership": true,
     "organizations": [
       {
@@ -242605,7 +242464,7 @@
     "squuid": "5be1a6b6-d97c-4b83-9572-81ccbce26d91",
     "name": "Selbermachen Media GmbH",
     "state": "active",
-    "controlDate": "2026-06-10T12:07:22.716Z",
+    "controlDate": "2026-11-30T09:47:35.370Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -243046,7 +242905,7 @@
     "squuid": "5be1a6b6-416b-4a39-8424-a143b2992b69",
     "name": "Senner Verlag GmbH",
     "state": "active",
-    "controlDate": "2026-06-10T12:18:47.039Z",
+    "controlDate": "2026-11-30T09:56:03.572Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -248360,7 +248219,7 @@
     "squuid": "619d00f3-dba8-4cb8-83b1-d9beee2fe826",
     "name": "SHB Hörfunkbeteiligungsgesellschaft mbH",
     "state": "active",
-    "controlDate": "2025-12-18T11:09:48.511Z",
+    "controlDate": "2026-11-30T10:08:09.254Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -249345,7 +249204,7 @@
     "squuid": "5be1a6b6-a8ee-483d-a761-176ef8c53ab9",
     "name": "Seitenbau GmbH",
     "state": "active",
-    "controlDate": "2026-06-10T12:02:10.565Z",
+    "controlDate": "2026-11-30T09:40:33.846Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -262997,7 +262856,7 @@
     "squuid": "5ee36f4e-0f4d-412e-9303-9b88157131ac",
     "name": "Siegener Verlagsgesellschaft mbH",
     "state": "active",
-    "controlDate": "2026-06-10T14:05:19.741Z",
+    "controlDate": "2026-11-30T10:27:36.172Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -273181,7 +273040,7 @@
     "name": "Siegerländer Wochen-Anzeiger GmbH & Co. KG",
     "limitedPartnership": true,
     "squuid": "64351791-7549-4897-ad99-ffb0626c9940",
-    "controlDate": "2026-06-10T14:13:35.898Z",
+    "controlDate": "2026-11-30T10:30:48.207Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -273245,7 +273104,7 @@
     "squuid": "643517a8-c367-47cb-899c-93985ae20368",
     "name": "Siegerländer Wochen-Anzeiger Verwaltungs-GmbH",
     "state": "active",
-    "controlDate": "2026-06-10T14:13:25.886Z",
+    "controlDate": "2026-11-30T10:30:39.595Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -275229,7 +275088,7 @@
     "squuid": "643519f6-2cfa-4bd5-bce0-6b893d3d623c",
     "name": "Siegener Druckgesellschaft mbH",
     "state": "active",
-    "controlDate": "2026-06-10T14:02:51.813Z",
+    "controlDate": "2026-11-30T10:22:11.534Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -296341,7 +296200,7 @@
     "squuid": "5be1a6b6-f45a-4391-88b2-78df2553885f",
     "name": "Service und Dienstleistungen der ver.di  GmbH",
     "state": "active",
-    "controlDate": "2026-06-10T12:28:02.425Z",
+    "controlDate": "2026-11-30T10:03:28.395Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -299424,7 +299283,7 @@
     "squuid": "5be1a6b6-b8b5-45a0-b4d8-4665ab2b5ba7",
     "name": "SIGNAL IDUNA Allgemeine Versicherung AG",
     "state": "active",
-    "controlDate": "2026-06-10T14:51:18.204Z",
+    "controlDate": "2026-11-30T10:43:33.724Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -299494,6 +299353,16 @@
     "controlDate": "2026-04-09T13:52:37.937Z",
     "organizations": [
       {
+        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
+        "name": "KEK",
+        "type": "organization"
+      },
+      {
+        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
+        "name": "DL",
+        "type": "organization"
+      },
+      {
         "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
         "name": "GGS",
         "fullName": "Gemeinsame Geschaeftsstelle",
@@ -299549,6 +299418,16 @@
     "name": "Pinault, François-Henri",
     "state": "active",
     "organizations": [
+      {
+        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
+        "name": "KEK",
+        "type": "organization"
+      },
+      {
+        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
+        "name": "DL",
+        "type": "organization"
+      },
       {
         "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
         "name": "GGS",
@@ -301533,7 +301412,7 @@
     "squuid": "6075a411-1af3-4be1-b3e7-be0f1100da92",
     "name": "SeitWerk GmbH",
     "state": "active",
-    "controlDate": "2026-06-10T12:03:08.241Z",
+    "controlDate": "2026-11-30T09:47:22.516Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -303813,9 +303692,13 @@
     "state": "active",
     "organizations": [
       {
-        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
-        "name": "GGS",
-        "fullName": "Gemeinsame Geschaeftsstelle",
+        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
+        "name": "KEK",
+        "type": "organization"
+      },
+      {
+        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
+        "name": "DL",
         "type": "organization"
       }
     ]
@@ -306815,9 +306698,13 @@
     "state": "active",
     "organizations": [
       {
-        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
-        "name": "GGS",
-        "fullName": "Gemeinsame Geschaeftsstelle",
+        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
+        "name": "KEK",
+        "type": "organization"
+      },
+      {
+        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
+        "name": "DL",
         "type": "organization"
       }
     ]
@@ -307059,9 +306946,13 @@
     "state": "active",
     "organizations": [
       {
-        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
-        "name": "GGS",
-        "fullName": "Gemeinsame Geschaeftsstelle",
+        "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
+        "name": "KEK",
+        "type": "organization"
+      },
+      {
+        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
+        "name": "DL",
         "type": "organization"
       }
     ]
