@@ -2284,7 +2284,7 @@
     "name": "Singener Wochenblatt GmbH & Co. KG",
     "limitedPartnership": true,
     "squuid": "64a805f7-835c-4071-88f2-bb7332855699",
-    "controlDate": "2026-06-10T15:03:05.020Z",
+    "controlDate": "2026-11-30T10:51:06.803Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -2326,7 +2326,7 @@
     "squuid": "64a8060b-93e8-4e39-a321-9a88bfde1c7f",
     "name": "Singener Wochenblatt Verwaltungs-GmbH",
     "state": "active",
-    "controlDate": "2026-06-10T15:02:56.769Z",
+    "controlDate": "2026-11-30T10:50:53.941Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -7962,7 +7962,7 @@
     "name": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
     "limitedPartnership": true,
     "squuid": "5be1a6b6-6ff9-4786-82e0-aa8770604520",
-    "controlDate": "2025-12-18T13:48:32.038Z",
+    "controlDate": "2026-11-30T13:29:39.438Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -8070,6 +8070,15 @@
         "held": {
           "squuid": "5be1a6b1-2642-43ab-8d3c-6ea2b834da19",
           "name": "Effilee"
+        }
+      },
+      {
+        "squuid": "6b0d7d20-d6f8-462e-ae95-110901e5426e",
+        "type": "operate",
+        "state": "active",
+        "held": {
+          "squuid": "6b0d7cb1-63c7-47f8-855b-8067230dfbce",
+          "name": "Spiegel Spezial"
         }
       }
     ]
@@ -8231,7 +8240,7 @@
     "squuid": "5be1a6b6-fcaa-46d1-a4fd-0e38dd0479d7",
     "name": "Sport1 GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T09:22:29.121Z",
+    "controlDate": "2026-11-30T13:59:44.102Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -8450,7 +8459,7 @@
     "squuid": "5be1a6b6-56d2-48f9-824b-7fac0e5a8810",
     "name": "Sport1 Medien GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T09:26:25.301Z",
+    "controlDate": "2026-11-30T13:59:07.265Z",
     "corporationName": "Sport1 Medien",
     "organizations": [
       {
@@ -10319,7 +10328,7 @@
     "squuid": "5be1a6b6-16c9-4c58-9037-a0a95a6e46d8",
     "name": "SPIEGEL TV Studios GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T08:58:04.428Z",
+    "controlDate": "2026-11-30T13:26:32.709Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -13618,7 +13627,7 @@
     "squuid": "5be1a6b6-4166-4519-b086-b122177e484a",
     "name": "Skyline Medien GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T07:53:58.437Z",
+    "controlDate": "2026-11-30T11:12:16.518Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -15442,7 +15451,7 @@
     "squuid": "5be1a6b6-035e-467d-a2e0-d492f8f7b8a2",
     "name": "Sport1 Holding GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T09:25:01.877Z",
+    "controlDate": "2026-11-30T14:02:31.707Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -17423,7 +17432,7 @@
     "squuid": "5be1a6b6-d9aa-40d2-a3a4-ac54136202f6",
     "name": "Société Générale",
     "state": "active",
-    "controlDate": "2026-06-11T08:07:16.822Z",
+    "controlDate": "2026-11-30T11:31:38.836Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -19372,7 +19381,7 @@
     "squuid": "5be1a6b6-7b27-4bc0-94fc-bd4e5afdcb1a",
     "name": "Sky Deutschland GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T07:49:38.823Z",
+    "controlDate": "2026-11-30T11:08:10.861Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -20742,7 +20751,7 @@
     "name": "Star FM GmbH & Co. KG",
     "limitedPartnership": true,
     "squuid": "5be1a6b6-d6bc-4680-a37b-5bd97a65f4e0",
-    "controlDate": "2026-06-11T11:34:54.183Z",
+    "controlDate": "2026-11-30T16:29:45.673Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -27125,7 +27134,7 @@
     "squuid": "5be1a6b6-71a6-4063-890a-94fd0f11618c",
     "name": "Solidarität Verwaltungs- und Treuhandgesellschaft mbH",
     "state": "active",
-    "controlDate": "2026-06-11T08:08:49.339Z",
+    "controlDate": "2026-11-30T11:31:54.598Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -29705,11 +29714,17 @@
     "squuid": "60c35cae-2055-434d-9df5-6df478cf9b72",
     "name": "Springer Nature Management AG",
     "state": "active",
-    "controlDate": "2026-06-11T10:18:39.098Z",
+    "controlDate": "2026-11-30T15:54:59.352Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
         "name": "DL",
+        "type": "organization"
+      },
+      {
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -30269,7 +30284,7 @@
     "squuid": "63285601-99a4-4867-aac1-37edf265914c",
     "name": "Speedster Bidco GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T08:43:00.279Z",
+    "controlDate": "2026-11-30T12:11:39.091Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -36955,7 +36970,7 @@
     "squuid": "5ee0e1c9-cdee-426b-8b5f-668c2a7c690e",
     "name": "SKN Druck und Verlag Verwaltungs GmbH",
     "state": "active",
-    "controlDate": "2026-06-10T15:06:32.879Z",
+    "controlDate": "2026-11-30T10:55:13.534Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -37530,7 +37545,7 @@
     "squuid": "5be1a6b6-ffa9-4969-9e8b-1767859786c7",
     "name": "souvenirs from the earth GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T08:40:02.268Z",
+    "controlDate": "2026-11-30T12:09:23.143Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -47728,6 +47743,7 @@
     "squuid": "6866ad26-66df-416c-b1ab-4d6d86190e62",
     "name": "SRB – Das Bürgerradio im Städtedreieck Saalfeld - Rudolstadt - Bad Blankenburg e.V.",
     "state": "active",
+    "controlDate": "2026-11-30T16:05:25.844Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -49780,7 +49796,7 @@
     "squuid": "5be1a6b6-bf9a-4c73-8374-7d6faee44613",
     "name": "Sony Pictures Entertainment Deutschland GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T08:17:19.095Z",
+    "controlDate": "2026-11-30T11:58:29.486Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -51308,7 +51324,7 @@
     "squuid": "5be1a6b6-ec20-4ad4-85d5-8fd11eb94dc3",
     "name": "Sportdigital.TV Sende- und Produktions GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T09:34:55.068Z",
+    "controlDate": "2026-11-30T14:10:59.650Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -51382,7 +51398,7 @@
     "squuid": "5be1a6b6-1453-4f65-9406-1767aef2e002",
     "name": "SPORTAINMENT Media Group GmbH & Co. KG",
     "state": "active",
-    "controlDate": "2026-06-11T09:30:15.996Z",
+    "controlDate": "2026-11-30T14:05:13.215Z",
     "limitedPartnership": true,
     "organizations": [
       {
@@ -61449,7 +61465,7 @@
     "squuid": "5c4f0fc7-be9f-42ea-b401-a61690591b2a",
     "name": "Sportbuzzer GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T09:33:25.202Z",
+    "controlDate": "2026-11-30T14:08:32.938Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -67122,10 +67138,10 @@
   },
   {
     "state": "active",
-    "name": "SPIEGEL TV Geschichte und Wissen GmbH & Co. KG",
+    "name": "Curiosity Europe GmbH & Co. KG",
     "limitedPartnership": true,
     "squuid": "5be1a6b6-8981-44ba-940e-43e7e7159fa7",
-    "controlDate": "2026-06-11T09:01:18.193Z",
+    "controlDate": "2026-11-30T12:26:58.901Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -80096,7 +80112,7 @@
     "squuid": "5be1a6b6-ff23-4b28-b464-b186ff05a914",
     "name": "State Street Global Advisors (US)",
     "state": "active",
-    "controlDate": "2026-06-11T11:41:51.501Z",
+    "controlDate": "2026-11-30T16:31:01.055Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -82514,7 +82530,7 @@
     "squuid": "61151977-5a0e-4d9f-9ddd-2e966f9d1e97",
     "name": "Solitaire Grundstücksverwaltungsgesellschaft mbH",
     "state": "active",
-    "controlDate": "2026-06-11T08:09:46.998Z",
+    "controlDate": "2026-11-30T11:32:19.754Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -90407,7 +90423,7 @@
     "squuid": "5be1a6b6-07bc-4c91-a87e-21a03eb06b23",
     "name": "Sky German Holdings GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T07:51:40.252Z",
+    "controlDate": "2026-11-30T11:09:46.079Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -91758,7 +91774,7 @@
     "squuid": "5be1a6b6-68b2-44f7-87c3-473bf33a2a4d",
     "name": "Stadtwerke Bonn GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T10:41:29.942Z",
+    "controlDate": "2026-11-30T16:19:19.235Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -91813,7 +91829,7 @@
     "squuid": "5be1a6b6-44ec-414f-95f0-bc29beea5622",
     "name": "Stadtwerke Köln GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T10:45:36.071Z",
+    "controlDate": "2026-11-30T16:20:40.585Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -97712,7 +97728,7 @@
     "squuid": "5be1a6b6-f526-4c2b-97dd-963ff9ac7d56",
     "name": "St. Benno Buch und Zeitschriften Verlagsgesellschaft mbH",
     "state": "active",
-    "controlDate": "2026-06-11T10:30:28.998Z",
+    "controlDate": "2026-11-30T16:09:17.483Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -97866,7 +97882,7 @@
     "squuid": "668e904f-3418-4481-a6e9-837e815a8fe9",
     "name": "Statista GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T11:42:07.141Z",
+    "controlDate": "2026-11-30T16:31:20.870Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -99409,7 +99425,7 @@
     "squuid": "5f33d494-490d-44b9-96df-fbd29247a8fc",
     "name": "SRF - Südthüringer Regionalfernsehen GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T10:28:00.380Z",
+    "controlDate": "2026-11-30T16:06:26.047Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -100042,7 +100058,7 @@
     "squuid": "5be1a6b6-8d96-49fc-8c54-feeddf2a01d9",
     "name": "Somibo GmbH & Co KG",
     "state": "active",
-    "controlDate": "2026-06-11T08:14:04.527Z",
+    "controlDate": "2026-11-30T11:38:25.118Z",
     "limitedPartnership": true,
     "organizations": [
       {
@@ -122398,7 +122414,7 @@
     "squuid": "5d35b815-2fa7-4d21-8b5f-e76a69349f81",
     "name": "Standard Medien AG",
     "state": "active",
-    "controlDate": "2026-06-11T10:50:20.945Z",
+    "controlDate": "2026-11-30T16:28:48.755Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -122447,7 +122463,7 @@
     "squuid": "5d35b7fc-c7e9-4dc4-9fd5-342f7083e1b2",
     "name": "Standard Verlagsgesellschaft mbH",
     "state": "active",
-    "controlDate": "2026-06-11T10:50:28.988Z",
+    "controlDate": "2026-11-30T16:29:01.020Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -131520,7 +131536,7 @@
     "squuid": "5be1a6b6-fd67-4240-8798-a58ac1c5eb79",
     "name": "Stadtwerke Bochum Holding GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T10:41:10.040Z",
+    "controlDate": "2026-11-30T16:19:12.111Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -131601,7 +131617,7 @@
     "squuid": "5be1a6b6-4d99-439e-90aa-033d22bce542",
     "name": "Stadtwerke Borken/Westf. GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T10:41:44.445Z",
+    "controlDate": "2026-11-30T16:19:27.935Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -131760,7 +131776,7 @@
     "squuid": "5be1a6b6-5b08-4a73-b9f3-df7a6123502b",
     "name": "Stadtwerke Gelsenkirchen GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T10:42:18.299Z",
+    "controlDate": "2026-11-30T16:20:06.630Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -132531,7 +132547,7 @@
     "squuid": "5be1a6b6-8ba5-44fc-8005-8020be3bcc39",
     "name": "Stadtwerke Hamm GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T10:42:25.491Z",
+    "controlDate": "2026-11-30T16:20:20.907Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -133979,7 +133995,7 @@
     "squuid": "5be1a6b6-2170-4ff1-837c-ec9255c936b4",
     "name": "Stadtwerke Münster GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T10:46:01.235Z",
+    "controlDate": "2026-11-30T16:20:53.531Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -134841,7 +134857,7 @@
     "squuid": "5be1a6b6-047e-46b8-95c8-66ae3db08147",
     "name": "Stadtwerke Rheine GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T10:46:15.695Z",
+    "controlDate": "2026-11-30T16:20:58.853Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -137205,11 +137221,6 @@
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
         "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
         "type": "organization"
       }
     ]
@@ -140162,7 +140173,7 @@
     "squuid": "5d35beb2-dd5f-4267-b78c-a1dec5e5a850",
     "name": "Steckenpferd Enterprises UG (haftungsbeschränkt)",
     "state": "active",
-    "controlDate": "2026-06-11T11:44:20.208Z",
+    "controlDate": "2026-11-30T16:31:48.213Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -143802,7 +143813,7 @@
     "squuid": "5fb7afec-0014-4458-9e3d-7e39a2444c7a",
     "name": "SM Medien GbR",
     "state": "active",
-    "controlDate": "2026-06-11T07:56:52.873Z",
+    "controlDate": "2026-11-30T11:15:23.203Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -145413,7 +145424,7 @@
     "squuid": "5d2ded40-047b-4572-ac0d-61b52a62b698",
     "name": "SPORTAL GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T09:31:20.209Z",
+    "controlDate": "2026-11-30T14:05:33.600Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -149127,7 +149138,7 @@
     "squuid": "61b771ca-d7c8-4b3b-80a1-130c8e07f58b",
     "name": "Splendid Medien AG",
     "state": "active",
-    "controlDate": "2026-06-11T09:13:35.997Z",
+    "controlDate": "2026-11-30T13:50:38.605Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -151493,7 +151504,7 @@
     "squuid": "627cfd3b-6996-4e8a-a122-cc6ad325c0d7",
     "name": "Stefan Hilscher Consulting GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T11:47:51.055Z",
+    "controlDate": "2026-11-30T16:33:12.145Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -156605,7 +156616,7 @@
     "squuid": "5eeb6bb9-7b98-4b92-9235-53f76ae93224",
     "name": "SR Broadcast Management GmbH & Co. KG",
     "state": "active",
-    "controlDate": "2026-06-11T10:23:03.233Z",
+    "controlDate": "2026-11-30T16:01:59.261Z",
     "limitedPartnership": true,
     "organizations": [
       {
@@ -159872,7 +159883,7 @@
     "squuid": "5d2f344f-9eba-4e5e-b3f2-28e0563c2818",
     "name": "Stadtwerke München GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T10:45:47.941Z",
+    "controlDate": "2026-11-30T16:20:46.081Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -160939,7 +160950,7 @@
     "squuid": "6203ee95-c681-470f-a9fe-25ea4c0335ba",
     "name": "SKS-Kairos GmbH",
     "state": "active",
-    "controlDate": "2026-06-10T15:14:31.256Z",
+    "controlDate": "2026-11-30T11:05:05.557Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -161198,7 +161209,7 @@
     "squuid": "5d3ae59d-b832-4477-93eb-3421c0f77b0b",
     "name": "State Street Corporation",
     "state": "active",
-    "controlDate": "2026-06-11T11:41:19.809Z",
+    "controlDate": "2026-11-30T16:30:51.747Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -161479,6 +161490,19 @@
         "squuid": "5b0830fd-9e97-4dfd-9136-f2f41022a6c8",
         "name": "MMV",
         "fullName": "Medienanstalt Mecklenburg-Vorpommern",
+        "type": "organization"
+      }
+    ]
+  },
+  {
+    "squuid": "6b0d781e-68c8-4718-a46e-57ab3fadea4b",
+    "name": "Curiosity Europe Verwaltungs-GmbH",
+    "state": "active",
+    "organizations": [
+      {
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -162138,7 +162162,7 @@
     "squuid": "5d2f3d62-fada-48fc-8dac-4bf5dedc91c5",
     "name": "sport media group GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T09:18:38.356Z",
+    "controlDate": "2026-11-30T13:53:27.050Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -163329,6 +163353,19 @@
     ]
   },
   {
+    "squuid": "6b0d8837-3a11-408a-8f80-0a3c784454c3",
+    "name": "Obotritia Capital KGaA",
+    "state": "active",
+    "organizations": [
+      {
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
+        "type": "organization"
+      }
+    ]
+  },
+  {
     "squuid": "62052e23-0e53-4918-bc6c-10542cccb41d",
     "name": "Hannover.de Internet GmbH",
     "state": "active",
@@ -164333,7 +164370,7 @@
     "squuid": "5edf6ecf-bbb7-47df-b574-50afcd04d6d4",
     "name": "Stadtmagazin Verlag Verwaltungs GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T10:39:36.194Z",
+    "controlDate": "2026-11-30T16:18:40.783Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -168921,7 +168958,7 @@
     "squuid": "5d302b9d-484e-4e3d-8629-6e995713a616",
     "name": "Stadtwerke Frankfurt am Main Holding GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T10:42:06.865Z",
+    "controlDate": "2026-11-30T16:19:54.215Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -180522,11 +180559,6 @@
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
         "name": "KEK",
         "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
-        "type": "organization"
       }
     ]
   },
@@ -186432,7 +186464,7 @@
     "squuid": "5f184f5b-ca85-4fa9-8613-9344c8f79f4a",
     "name": "SPORTAINMENT Medien Verwaltungs GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T09:28:18.256Z",
+    "controlDate": "2026-11-30T14:02:50.887Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -186804,7 +186836,7 @@
     "squuid": "685bbd1d-3598-4b4d-ba35-12788af40818",
     "name": "Stadtmarketing Pößneck GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T10:39:51.095Z",
+    "controlDate": "2026-11-30T16:18:54.454Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -186837,7 +186869,7 @@
     "squuid": "685bbcd6-dab9-490e-a409-71843bb8a220",
     "name": "Stadtwerke Jena GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T10:43:11.589Z",
+    "controlDate": "2026-11-30T16:20:33.625Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -188180,7 +188212,7 @@
     "squuid": "639c4a8c-9fca-415b-aa78-f6a7cd7a3ad8",
     "name": "SK ONE GmbH",
     "state": "active",
-    "controlDate": "2026-06-10T15:04:50.214Z",
+    "controlDate": "2026-11-30T10:52:15.490Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -189243,7 +189275,7 @@
     "squuid": "5f1964f6-4e42-484d-924c-b6d0faead925",
     "name": "SPIEGEL TV Geschichte und Wissen Verwaltungs-GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T09:00:06.872Z",
+    "controlDate": "2026-11-30T12:26:43.734Z",
     "organizations": [
       {
         "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
@@ -193571,7 +193603,7 @@
     "squuid": "5efb014d-25a1-4255-8bb8-6138f8307e74",
     "name": "SR Beteiligungs GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T10:22:00.957Z",
+    "controlDate": "2026-11-30T16:00:53.367Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -194034,7 +194066,7 @@
     "squuid": "5efb0543-2409-45bd-9fe6-34ac50aed48b",
     "name": "SR Medien Management GmbH & Co. KG",
     "state": "active",
-    "controlDate": "2021-06-28T10:34:09.641Z",
+    "controlDate": "2026-11-30T16:02:37.475Z",
     "limitedPartnership": true,
     "organizations": [
       {
@@ -197900,7 +197932,7 @@
     "name": "Sky Deutschland Fernsehen GmbH & Co. KG",
     "limitedPartnership": true,
     "squuid": "61e6a021-57c9-4e5f-bc71-5167884ad1ce",
-    "controlDate": "2026-06-11T07:46:04.771Z",
+    "controlDate": "2026-11-30T11:08:20.408Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -200453,7 +200485,7 @@
     "squuid": "61b1e198-9828-4ab8-9098-1974c8b2c5b2",
     "name": "Spintler Medien Verwaltungs UG (haftungsbeschränkt)",
     "state": "active",
-    "controlDate": "2026-06-11T09:12:47.431Z",
+    "controlDate": "2026-11-30T13:46:46.442Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -206400,7 +206432,7 @@
     "squuid": "5f7c8229-ae7e-417e-b586-287598cf78a2",
     "name": "Stadtwerke Energie Jena-Pößneck GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T10:41:57.740Z",
+    "controlDate": "2026-11-30T16:19:45.211Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -210948,7 +210980,7 @@
     "squuid": "5f905285-3715-460e-affd-dc041afaea8a",
     "name": "SR Management GmbH & Co. KG",
     "state": "active",
-    "controlDate": "2026-06-11T10:23:39.664Z",
+    "controlDate": "2026-11-30T16:02:28.651Z",
     "limitedPartnership": true,
     "organizations": [
       {
@@ -219316,11 +219348,6 @@
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
         "name": "KEK",
         "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
-        "type": "organization"
       }
     ]
   },
@@ -221895,7 +221922,7 @@
     "squuid": "5be1a6b6-a7df-49a0-be28-c8ea5f8ab3f0",
     "name": "Springer Medizin Verlag GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T10:12:46.150Z",
+    "controlDate": "2026-11-30T15:46:06.985Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -222470,11 +222497,17 @@
     "squuid": "5be1a6b6-f2a9-45b1-bd71-232ceffa4fb4",
     "name": "Springer Nature Three GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T10:19:16.313Z",
+    "controlDate": "2026-11-30T15:49:55.145Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
         "name": "DL",
+        "type": "organization"
+      },
+      {
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -223473,7 +223506,7 @@
     "name": "SKN Druck und Verlag GmbH & Co KG",
     "limitedPartnership": true,
     "squuid": "5be1a6b6-b427-4188-bb05-236486d46c8e",
-    "controlDate": "2026-06-10T15:08:30.209Z",
+    "controlDate": "2026-11-30T10:59:47.464Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -229075,7 +229108,7 @@
     "squuid": "5be1a6b6-3f89-46b0-9c8b-362f335002c0",
     "name": "Spektrum der Wissenschaft Verlagsgesellschaft mbH",
     "state": "active",
-    "controlDate": "2026-06-11T08:44:44.220Z",
+    "controlDate": "2026-11-30T12:12:33.965Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -229162,7 +229195,7 @@
     "squuid": "5be1a6b6-16cf-456e-9bd5-021a58269cc2",
     "name": "Sportverlag Schmidt & Dreisilker GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T09:51:12.133Z",
+    "controlDate": "2026-11-30T15:35:51.959Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -229244,7 +229277,7 @@
     "squuid": "5be1a6b6-e1c7-48f3-b22b-c8a114bbc94f",
     "name": "Stadt-Revue Verlags-GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T10:34:53.587Z",
+    "controlDate": "2026-11-30T16:14:30.903Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -233486,7 +233519,7 @@
     "squuid": "5be1a6b6-5e6b-4201-a673-50dd2aff16df",
     "name": "Spiegel Beteiligungsmanagement GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T08:54:42.347Z",
+    "controlDate": "2026-11-30T12:25:49.032Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -242838,7 +242871,7 @@
     "name": "Stadtlust-Verlag GmbH & Co KG",
     "limitedPartnership": true,
     "squuid": "5be1a6b6-9bfe-4e6d-8f81-3319c60f41f8",
-    "controlDate": "2026-06-11T10:38:50.389Z",
+    "controlDate": "2026-11-30T16:15:48.760Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -243917,7 +243950,7 @@
     "squuid": "5be1a6b6-5bb1-481a-96c5-3f9fd14dce4b",
     "name": "Solutions by Handelsblatt Media Group GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T08:10:42.369Z",
+    "controlDate": "2026-11-30T11:32:39.586Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -244110,7 +244143,7 @@
     "squuid": "69e5fd86-6590-4ce6-bbde-a198585eb4cc",
     "name": "SoulVision Holding GmbH",
     "state": "active",
-    "controlDate": "2026-04-28T10:46:13.169Z",
+    "controlDate": "2026-11-30T12:07:06.673Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -247861,7 +247894,7 @@
     "squuid": "6409c71e-f0ef-403a-ab72-9362180bcf34",
     "name": "SonntagsReport Beteiligungsgesellschaft mbH",
     "state": "active",
-    "controlDate": "2026-06-11T08:15:41.785Z",
+    "controlDate": "2026-11-30T11:38:38.738Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -247954,7 +247987,7 @@
     "name": "SonntagsReport GmbH & Co. KG",
     "limitedPartnership": true,
     "squuid": "6409c703-9b64-4a1c-87c3-ecaf7e5a4cf9",
-    "controlDate": "2026-06-11T08:15:50.530Z",
+    "controlDate": "2026-11-30T11:40:11.634Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -248933,7 +248966,7 @@
     "squuid": "622f45a1-5a8e-4ed5-add5-9bdcbaa8f8cb",
     "name": "Sport Aktiv Media GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T09:17:30.965Z",
+    "controlDate": "2026-11-30T13:52:50.648Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -252116,7 +252149,7 @@
     "squuid": "5be1a6b6-d28b-47ee-947e-e7e454f013ca",
     "name": "spomedis GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T09:14:26.208Z",
+    "controlDate": "2026-11-30T13:50:56.236Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -252328,7 +252361,7 @@
     "squuid": "5be1a6b6-ca48-4fd3-9489-5da62d90180e",
     "name": "Sozialverband VdK Deutschland e.V.",
     "state": "active",
-    "controlDate": "2020-06-17T13:02:17.994Z",
+    "controlDate": "2026-11-30T12:10:40.691Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -255061,7 +255094,7 @@
     "squuid": "5be1a6b6-1584-41fa-aaff-7fe68392abf9",
     "name": "Social Publish Verlag 2010 GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T08:05:11.181Z",
+    "controlDate": "2026-11-30T11:23:15.542Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -255076,7 +255109,7 @@
         "state": "active",
         "held": {
           "squuid": "5be1a6b1-2502-4567-9925-d4b26bb6d587",
-          "name": "enorm"
+          "name": "Good Impact"
         }
       },
       {
@@ -255085,7 +255118,7 @@
         "state": "active",
         "held": {
           "squuid": "5be1a6b1-4562-403f-ba75-bc14f94ca438",
-          "name": "www.enorm-magazin.de"
+          "name": "www.goodnews.eu"
         }
       }
     ]
@@ -255107,7 +255140,7 @@
     "squuid": "5be1a6b6-be9c-4bf4-a549-45d67a9cd764",
     "name": "SPH Social Publish 2010 GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T08:43:14.863Z",
+    "controlDate": "2026-11-30T12:25:01.281Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -255227,11 +255260,17 @@
     "squuid": "5be1a6b6-0813-4ce6-9c60-b6e38b734787",
     "name": "Springer Nature Two GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T10:19:24.981Z",
+    "controlDate": "2026-11-30T15:49:47.944Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
         "name": "DL",
+        "type": "organization"
+      },
+      {
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -255376,7 +255415,7 @@
     "squuid": "5be1a6b6-d096-4bc9-a509-dbe419151026",
     "name": "Springer Fachmedien Wiesbaden GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T10:11:23.927Z",
+    "controlDate": "2026-11-30T15:41:29.602Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -256201,7 +256240,7 @@
     "squuid": "5be1a6b6-efb6-4178-a7d4-a65f346c332b",
     "name": "Smartbroker Holding AG",
     "state": "active",
-    "controlDate": "2026-06-11T07:59:09.998Z",
+    "controlDate": "2026-11-30T11:15:43.397Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -257202,7 +257241,7 @@
     "squuid": "5be1a6b6-d503-4989-bfd6-e8b3cd3b21cf",
     "name": "Sporthouse.de AG",
     "state": "active",
-    "controlDate": "2026-06-11T09:36:49.659Z",
+    "controlDate": "2026-11-30T14:12:39.006Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -265086,11 +265125,6 @@
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
         "name": "KEK",
         "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
-        "type": "organization"
       }
     ]
   },
@@ -265249,11 +265283,6 @@
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
         "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
         "type": "organization"
       }
     ]
@@ -265509,11 +265538,6 @@
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
         "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
         "type": "organization"
       }
     ]
@@ -267861,11 +267885,6 @@
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
         "name": "KEK",
         "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
-        "type": "organization"
       }
     ]
   },
@@ -267930,7 +267949,7 @@
     "squuid": "619e664c-f3ec-4d35-9dc7-67b991f795d8",
     "name": "Spintler Medien UG (haftungsbeschränkt) & Co. KG",
     "state": "active",
-    "controlDate": "2026-06-11T09:12:29.856Z",
+    "controlDate": "2026-11-30T13:46:38.752Z",
     "limitedPartnership": true,
     "organizations": [
       {
@@ -268226,11 +268245,6 @@
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
         "name": "KEK",
         "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
-        "type": "organization"
       }
     ]
   },
@@ -268418,11 +268432,6 @@
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
         "name": "KEK",
         "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
-        "type": "organization"
       }
     ]
   },
@@ -268585,11 +268594,6 @@
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
         "name": "KEK",
         "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
-        "type": "organization"
       }
     ]
   },
@@ -268743,11 +268747,6 @@
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
         "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
         "type": "organization"
       }
     ]
@@ -268937,11 +268936,6 @@
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
         "name": "KEK",
         "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
-        "type": "organization"
       }
     ]
   },
@@ -269057,11 +269051,6 @@
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
         "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
         "type": "organization"
       }
     ]
@@ -269227,11 +269216,6 @@
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
         "name": "KEK",
         "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
-        "type": "organization"
       }
     ]
   },
@@ -269283,11 +269267,6 @@
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
         "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
         "type": "organization"
       }
     ]
@@ -269424,11 +269403,6 @@
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
         "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
         "type": "organization"
       }
     ]
@@ -269570,11 +269544,6 @@
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
         "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
         "type": "organization"
       }
     ]
@@ -269766,11 +269735,6 @@
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
         "name": "KEK",
         "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
-        "type": "organization"
       }
     ]
   },
@@ -269890,11 +269854,6 @@
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
         "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
         "type": "organization"
       }
     ]
@@ -270164,11 +270123,6 @@
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
         "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
         "type": "organization"
       }
     ]
@@ -272141,7 +272095,7 @@
     "squuid": "5f045030-5761-4c94-841c-88dfa75b4d00",
     "name": "Sky Deutschland Verwaltungs-GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T07:48:51.054Z",
+    "controlDate": "2026-11-30T11:07:56.519Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -272487,7 +272441,7 @@
     "squuid": "60d47eeb-95da-438c-8cd0-fc0d6eccafe2",
     "name": "SPINTLER Druck und Verlag GmbH Medienhaus Weiden",
     "state": "active",
-    "controlDate": "2026-06-11T09:12:20.444Z",
+    "controlDate": "2026-11-30T13:45:11.035Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -272678,11 +272632,17 @@
     "squuid": "5be1a6b6-98d9-4b98-948a-ee46e5fd0664",
     "name": "Springer Nature One GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T10:19:01.775Z",
+    "controlDate": "2026-11-30T15:49:38.988Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
         "name": "DL",
+        "type": "organization"
+      },
+      {
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -272920,7 +272880,7 @@
     "squuid": "5be1a6b6-e031-4d91-b9c0-c7b3a5877101",
     "name": "Springer-Verlag GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T10:20:13.015Z",
+    "controlDate": "2026-11-30T15:58:06.947Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -277679,16 +277639,11 @@
     "squuid": "5be1a6b6-1afc-4d00-885d-675da3fd7eac",
     "name": "sporttotal.tv GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T09:50:17.439Z",
+    "controlDate": "2026-11-30T14:25:25.081Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
         "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
         "type": "organization"
       }
     ],
@@ -277700,15 +277655,6 @@
         "held": {
           "squuid": "5be1a6b1-916c-4ee7-9fac-8bb791c3ce86",
           "name": "#dabeiTV"
-        }
-      },
-      {
-        "squuid": "5f159189-0553-40ee-97a4-a06992be8ad1",
-        "type": "operate",
-        "state": "active",
-        "held": {
-          "squuid": "5f159131-ed35-4b62-8e96-d2db7a7bf152",
-          "name": "www.sporttotal.tv"
         }
       },
       {
@@ -277726,17 +277672,23 @@
     "squuid": "5be1a6b6-584d-477e-b42b-4c094067a69f",
     "name": "SPORTTOTAL AG",
     "state": "active",
-    "controlDate": "2026-06-11T09:50:07.682Z",
+    "controlDate": "2026-11-30T14:29:44.718Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
         "name": "KEK",
         "type": "organization"
-      },
+      }
+    ],
+    "operates": [
       {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
-        "type": "organization"
+        "squuid": "6b0d97b6-511d-44d7-be5f-011e3dd80d25",
+        "type": "operate",
+        "state": "active",
+        "held": {
+          "squuid": "5f159131-ed35-4b62-8e96-d2db7a7bf152",
+          "name": "www.sporttotal.tv"
+        }
       }
     ]
   },
@@ -277894,11 +277846,6 @@
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
         "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
         "type": "organization"
       }
     ]
@@ -288861,11 +288808,12 @@
     "squuid": "5be1a6b6-0f25-4aa0-ba8a-72b9544d23d7",
     "name": "Springer Nature International GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T10:18:30.787Z",
+    "controlDate": "2026-11-30T15:50:37.937Z",
     "organizations": [
       {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -288874,12 +288822,18 @@
     "squuid": "5be1a6b6-af7c-4f1d-b610-d0f4a4bb8ff1",
     "name": "Springer Nature Deutschland GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T10:18:08.804Z",
+    "controlDate": "2026-11-30T15:54:51.420Z",
     "corporationName": "Springer Nature",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
         "name": "DL",
+        "type": "organization"
+      },
+      {
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -288888,12 +288842,18 @@
     "squuid": "5be1a6b6-0de1-471f-a8f9-bf05cab69142",
     "name": "Springer Nature AG & Co. KGaA",
     "state": "active",
-    "controlDate": "2026-06-11T10:15:54.738Z",
+    "controlDate": "2026-11-30T15:49:10.089Z",
     "limitedPartnership": true,
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
         "name": "DL",
+        "type": "organization"
+      },
+      {
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -288908,6 +288868,12 @@
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
         "name": "DL",
         "type": "organization"
+      },
+      {
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
+        "type": "organization"
       }
     ]
   },
@@ -288915,11 +288881,17 @@
     "squuid": "5be1a6b6-85cf-42bc-aae9-ae90ba292b7b",
     "name": "Springer Science + Business Media GP Acquisition S.C.A.",
     "state": "active",
-    "controlDate": "2026-06-11T10:19:52.273Z",
+    "controlDate": "2026-11-30T15:56:27.169Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
         "name": "DL",
+        "type": "organization"
+      },
+      {
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -288934,6 +288906,12 @@
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
         "name": "DL",
         "type": "organization"
+      },
+      {
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
+        "type": "organization"
       }
     ]
   },
@@ -288947,6 +288925,12 @@
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
         "name": "DL",
         "type": "organization"
+      },
+      {
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
+        "type": "organization"
       }
     ]
   },
@@ -288959,6 +288943,12 @@
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
         "name": "DL",
+        "type": "organization"
+      },
+      {
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -297554,11 +297544,6 @@
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
         "name": "KEK",
         "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
-        "type": "organization"
       }
     ]
   },
@@ -303916,11 +303901,6 @@
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
         "name": "KEK",
         "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
-        "type": "organization"
       }
     ]
   },
@@ -303951,11 +303931,6 @@
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
         "name": "KEK",
-        "type": "organization"
-      },
-      {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
         "type": "organization"
       }
     ]
@@ -307005,7 +306980,7 @@
     "squuid": "5fd46a9b-7682-4253-92c4-d4cea1561335",
     "name": "Sports Trade GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T09:39:40.508Z",
+    "controlDate": "2026-11-30T14:15:20.237Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -307172,7 +307147,7 @@
     "squuid": "61545fba-1506-478e-99d7-f062e9b551c9",
     "name": "Sportlight - Böhm & Hofmann GbR",
     "state": "active",
-    "controlDate": "2026-06-11T09:37:23.045Z",
+    "controlDate": "2026-11-30T14:13:54.658Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -307466,7 +307441,7 @@
     "squuid": "5cda7bcf-78a8-431c-8823-ec6333215de9",
     "name": "SOSTNT Luxembourg S.á.r.l.",
     "state": "active",
-    "controlDate": "2026-06-11T08:39:39.590Z",
+    "controlDate": "2026-11-30T12:05:38.893Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -308231,7 +308206,7 @@
     "squuid": "60a254da-e6da-4c31-91a5-07d283bd2521",
     "name": "Spintler Verwaltungs-Gesellschaft mbH",
     "state": "active",
-    "controlDate": "2026-06-11T09:13:03.791Z",
+    "controlDate": "2026-11-30T13:47:28.632Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -310476,7 +310451,7 @@
     "squuid": "5c3c7668-d6a0-4d44-96f0-a83c952e83a1",
     "name": "So Gesund Verlag GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T08:03:20.868Z",
+    "controlDate": "2026-11-30T11:17:20.751Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
