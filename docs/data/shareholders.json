@@ -26374,6 +26374,7 @@
     "squuid": "5be1a6b6-2949-4e30-ad60-ff91c68aba29",
     "name": "Stiftung Funkerberg Königs Wusterhausen",
     "state": "active",
+    "controlDate": "2026-12-01T11:38:29.622Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -50552,7 +50553,7 @@
     "squuid": "5be1a6b6-b5eb-453d-94dc-961e093c7c18",
     "name": "Stingray Digital International Ltd.",
     "state": "active",
-    "controlDate": "2026-06-11T13:13:24.327Z",
+    "controlDate": "2026-12-01T11:44:58.105Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -56875,6 +56876,24 @@
         "held": {
           "squuid": "6749d6cf-14ec-4dd7-9b1c-88207ec9c7cd",
           "name": "www.rundschau-gaildorf.de"
+        }
+      },
+      {
+        "squuid": "6b0eb9cc-806e-4d75-b77a-4b3eb0808fb9",
+        "type": "operate",
+        "state": "active",
+        "held": {
+          "squuid": "5be1a6b1-aaff-4237-946c-4376012d474b",
+          "name": "Backnanger Kreiszeitung"
+        }
+      },
+      {
+        "squuid": "6b0ebae2-3d4b-4c35-82a9-ad895d00f1ac",
+        "type": "operate",
+        "state": "active",
+        "held": {
+          "squuid": "5be1a6b1-6cac-4af0-86cb-09a9abf2f971",
+          "name": "www.bkz.de"
         }
       }
     ]
@@ -69195,6 +69214,15 @@
         "held": {
           "squuid": "6a8d444d-f365-449f-b1e3-3fab883b413a",
           "name": "Volksstimme (MVM)"
+        }
+      },
+      {
+        "squuid": "6b0eb9e8-02c0-4887-adde-6cbe272691c6",
+        "type": "operate",
+        "state": "active",
+        "held": {
+          "squuid": "5be1a6b1-aaff-4237-946c-4376012d474b",
+          "name": "Backnanger Kreiszeitung"
         }
       }
     ]
@@ -91325,7 +91353,7 @@
     "squuid": "5be1a6b6-5a59-42bc-9ea4-8899488115f8",
     "name": "Stingray Digital Group, Inc.",
     "state": "active",
-    "controlDate": "2026-06-11T13:13:09.885Z",
+    "controlDate": "2026-12-01T11:44:34.233Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -102068,7 +102096,7 @@
     "squuid": "5eb03cfa-1b7a-4248-b668-88f5c24aee10",
     "name": "Strecker GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T13:21:26.071Z",
+    "controlDate": "2026-12-01T11:51:44.702Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -145860,7 +145888,7 @@
     "squuid": "5ede0b18-f7ae-44d6-bde2-8f1300580d6e",
     "name": "Stein Consult GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T11:48:47.300Z",
+    "controlDate": "2026-12-01T11:26:45.438Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -150465,6 +150493,7 @@
     "squuid": "6b09643b-7d6e-4e56-9396-5732accaa13c",
     "name": "Schwarz New Ventures Holding GmbH",
     "state": "active",
+    "controlDate": "2026-12-01T10:57:12.340Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -153635,7 +153664,7 @@
     "squuid": "5d398207-cc1c-4fb0-8152-5f28ae95ff03",
     "name": "Straubing Tigers Beteiligungs UG (haftungsbeschränkt)",
     "state": "active",
-    "controlDate": "2026-06-11T13:18:49.931Z",
+    "controlDate": "2026-12-01T11:49:08.130Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -158338,7 +158367,7 @@
     "squuid": "5d39890e-bcdd-48b1-85cd-454a4ecdbe29",
     "name": "Stoffel Holding GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T13:16:09.830Z",
+    "controlDate": "2026-12-01T11:48:05.460Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -166723,6 +166752,19 @@
     ]
   },
   {
+    "squuid": "6b0ea598-13d1-4461-b430-7423a9aedfb3",
+    "name": "Ancat HoldCo GmbH & Co. KG",
+    "state": "active",
+    "organizations": [
+      {
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
+        "type": "organization"
+      }
+    ]
+  },
+  {
     "squuid": "68f8ca3a-4524-4ad7-a6df-a9c5ddc4ccf8",
     "name": "Reger, Dr. Gerald",
     "state": "active",
@@ -167488,7 +167530,7 @@
     "squuid": "69316ec2-35c7-471f-9093-4dac6a089e6f",
     "name": "Sternevent GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T11:53:30.358Z",
+    "controlDate": "2026-12-01T11:34:19.853Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -168057,6 +168099,19 @@
     ]
   },
   {
+    "squuid": "6b0eac3f-1f24-457f-a56c-b12a0c3503da",
+    "name": "Viessmann Zweite Beteiligungs B.V.",
+    "state": "active",
+    "organizations": [
+      {
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
+        "type": "organization"
+      }
+    ]
+  },
+  {
     "squuid": "5f0c5018-70c5-4746-8c7b-c8c4245c2851",
     "name": "Wende, Edmund",
     "state": "active",
@@ -168277,10 +168332,49 @@
     ]
   },
   {
+    "squuid": "6b0eabf8-19bd-46ba-a6ec-0a5e701da8f5",
+    "name": "MXV II Beteiligungs AG",
+    "state": "active",
+    "organizations": [
+      {
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
+        "type": "organization"
+      }
+    ]
+  },
+  {
+    "squuid": "6b0eabe7-c9b2-49f5-9291-173eb460f445",
+    "name": "MXV Beteiligungs AG",
+    "state": "active",
+    "organizations": [
+      {
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
+        "type": "organization"
+      }
+    ]
+  },
+  {
     "squuid": "5ebbd55d-3f40-48a7-bc2e-e2c8b4877bb4",
     "name": "3D Skywalkers BV ",
     "state": "archived",
     "controlDate": "2023-09-22T14:51:05.268Z",
+    "organizations": [
+      {
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
+        "type": "organization"
+      }
+    ]
+  },
+  {
+    "squuid": "6b0eac2b-dfd5-4b95-831b-1e6a94d2757a",
+    "name": "Viessmann Generations Beteiligungs AG",
+    "state": "active",
     "organizations": [
       {
         "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
@@ -168305,11 +168399,37 @@
     ]
   },
   {
+    "squuid": "6b0eac0d-0f0c-458e-ae0a-53e357c1940b",
+    "name": "Viessmann, Dr. Martin",
+    "state": "active",
+    "organizations": [
+      {
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
+        "type": "organization"
+      }
+    ]
+  },
+  {
     "squuid": "5f0c5e6a-1f9c-4ec8-b87d-2a41e1faeb99",
     "name": "Josef Lütticke KG",
     "state": "active",
     "controlDate": "2026-05-18T12:06:23.731Z",
     "limitedPartnership": true,
+    "organizations": [
+      {
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
+        "type": "organization"
+      }
+    ]
+  },
+  {
+    "squuid": "6b0eab89-6c8b-4dad-8467-dfac57ba1d2e",
+    "name": "Viessmann Generations Group Beteiligungs OHG",
+    "state": "active",
     "organizations": [
       {
         "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
@@ -168409,8 +168529,34 @@
     ]
   },
   {
+    "squuid": "6b0eab6b-06ea-44e1-a6b8-3db19699af4b",
+    "name": "Viessmann Komplementär B.V.",
+    "state": "active",
+    "organizations": [
+      {
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
+        "type": "organization"
+      }
+    ]
+  },
+  {
     "squuid": "5f0c5ddc-bb33-45f0-964c-4a9b17158835",
     "name": "Glawe, Hans-Joachim",
+    "state": "active",
+    "organizations": [
+      {
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
+        "type": "organization"
+      }
+    ]
+  },
+  {
+    "squuid": "6b0eabc9-91d1-471c-a7e0-ee346be4e6e3",
+    "name": "MV II Beteiligungs AG",
     "state": "active",
     "organizations": [
       {
@@ -168506,6 +168652,19 @@
         "squuid": "5b083572-de6f-4f77-b1d0-15f08ed9a01c",
         "name": "NLM",
         "fullName": "Niedersächsische Landesmedienanstalt",
+        "type": "organization"
+      }
+    ]
+  },
+  {
+    "squuid": "6b0eabb8-ccac-4ef5-bf96-5fd08c53bdb5",
+    "name": "MV I Beteiligungs AG",
+    "state": "active",
+    "organizations": [
+      {
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -169067,7 +169226,7 @@
     "squuid": "6357f1bd-f791-4136-b57d-600d30e61fdd",
     "name": "Steger-Ohnesorge GbR",
     "state": "active",
-    "controlDate": "2026-06-11T11:48:33.354Z",
+    "controlDate": "2026-12-01T11:26:11.224Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -194477,7 +194636,7 @@
     "squuid": "5d2c8736-dde8-4695-b370-394315f42729",
     "name": "Stiftung Warentest",
     "state": "active",
-    "controlDate": "2024-12-19T11:47:01.375Z",
+    "controlDate": "2026-12-01T11:41:34.167Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -195922,7 +196081,7 @@
     "squuid": "5d382b46-6762-4913-82a0-0d0fe24409d9",
     "name": "Straubing Tigers GmbH & Co. KG",
     "state": "active",
-    "controlDate": "2026-06-11T13:20:11.019Z",
+    "controlDate": "2026-12-01T11:49:21.801Z",
     "limitedPartnership": true,
     "organizations": [
       {
@@ -203206,7 +203365,7 @@
     "squuid": "5f06f678-f6df-4a75-bccf-bb2ccec1a9bb",
     "name": "Straubing Tigers Verwaltungs GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T13:19:29.151Z",
+    "controlDate": "2026-12-01T11:49:29.679Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -210533,7 +210692,7 @@
     "squuid": "5beed69e-60df-4fa6-b732-a79616af9282",
     "name": "Strecker Stiftung Beteiligungs GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T13:22:29.310Z",
+    "controlDate": "2026-12-01T11:51:54.224Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -212998,7 +213157,7 @@
     "squuid": "5ef5c92e-331b-47ab-8629-9b0215273730",
     "name": "Ströer Management SE",
     "state": "active",
-    "controlDate": "2026-06-12T08:14:18.433Z",
+    "controlDate": "2026-12-01T12:32:31.567Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -229544,15 +229703,6 @@
         }
       },
       {
-        "squuid": "5e3c244f-ee57-49e9-b70d-b1b346ed989f",
-        "type": "operate",
-        "state": "active",
-        "held": {
-          "squuid": "5be1a6b1-aaff-4237-946c-4376012d474b",
-          "name": "Backnanger Kreiszeitung"
-        }
-      },
-      {
         "squuid": "5ecb9f27-391e-4aa9-b5ab-fa7027b52fdb",
         "type": "operate",
         "state": "active",
@@ -235281,7 +235431,7 @@
     "squuid": "5be1a6b6-4687-4e9d-be50-4d96ad36af0e",
     "name": "Stroh Druck und Medien GmbH Backnang",
     "state": "active",
-    "controlDate": "2026-06-12T08:05:49.523Z",
+    "controlDate": "2026-12-01T12:04:57.883Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -246532,7 +246682,7 @@
     "squuid": "5be1a6b6-03e4-4007-9948-74e88cb1e596",
     "name": "Ströer Publishing Hub GmbH",
     "state": "active",
-    "controlDate": "2026-06-12T08:15:54.152Z",
+    "controlDate": "2026-12-01T12:23:49.656Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -249004,7 +249154,7 @@
     "squuid": "5be1a6b6-2170-46c7-a9e6-5d59f5bf282e",
     "name": "Ströer Social Publishing GmbH",
     "state": "active",
-    "controlDate": "2026-06-12T08:21:55.710Z",
+    "controlDate": "2026-12-01T12:24:57.879Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -255517,6 +255667,15 @@
           "squuid": "64942221-416d-4cdb-ae96-7072ac746704",
           "name": "www.swp-wochenblatt.weekli.de"
         }
+      },
+      {
+        "squuid": "6b0ebaea-8cbf-4ea4-b0f1-dc6be5db59f5",
+        "type": "operate",
+        "state": "active",
+        "held": {
+          "squuid": "5be1a6b1-6cac-4af0-86cb-09a9abf2f971",
+          "name": "www.bkz.de"
+        }
       }
     ]
   },
@@ -260487,7 +260646,7 @@
     "squuid": "5be1a6b6-bcab-4cbe-82df-bf0be2b34cd8",
     "name": "Ströer Digital Publishing GmbH",
     "state": "active",
-    "controlDate": "2026-06-12T08:11:32.247Z",
+    "controlDate": "2026-12-01T12:20:28.306Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -260539,7 +260698,7 @@
     "name": "Ströer SE & Co KG aA",
     "limitedPartnership": true,
     "squuid": "5be1a6b6-597a-4f10-8361-53f199954657",
-    "controlDate": "2026-06-12T08:32:48.629Z",
+    "controlDate": "2026-12-01T12:37:56.940Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -262149,7 +262308,7 @@
     "squuid": "5be1a6b6-e442-446f-ba00-9bf3310d442f",
     "name": "Stiftung für das Sorbische Volk",
     "state": "active",
-    "controlDate": "2020-01-09T13:36:53.122Z",
+    "controlDate": "2026-12-01T11:38:20.995Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -263298,7 +263457,7 @@
     "squuid": "5be1a6b6-cf0a-4775-8cf9-ccb8637800be",
     "name": "Stiftung Westfälische Landschaft",
     "state": "active",
-    "controlDate": "2020-05-20T11:57:24.187Z",
+    "controlDate": "2026-12-01T11:42:08.425Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -276258,7 +276417,7 @@
     "squuid": "5be1a6b6-710a-4e14-ad65-f50014a6c653",
     "name": "Ströer Content Group GmbH",
     "state": "active",
-    "controlDate": "2026-06-12T08:11:17.231Z",
+    "controlDate": "2026-12-01T12:20:05.681Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -278086,7 +278245,7 @@
     "squuid": "5be1a6b6-2836-4388-846f-8a2b992c3a7a",
     "name": "Stiftung Presse-Haus NRZ",
     "state": "active",
-    "controlDate": "2020-06-09T13:36:35.152Z",
+    "controlDate": "2026-12-01T11:38:46.859Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -288305,7 +288464,7 @@
     "squuid": "5e29adbc-6446-4230-8bc6-fcbe2d8d6323",
     "name": "Ströer News Publishing GmbH",
     "state": "active",
-    "controlDate": "2026-06-12T08:21:00.433Z",
+    "controlDate": "2026-12-01T12:22:59.176Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -289141,7 +289300,7 @@
     "squuid": "5be1a6b6-43ee-44de-9553-c946116b08dd",
     "name": "Steingart, Gabor (& Management der Media Pioneer Publishing AG)",
     "state": "active",
-    "controlDate": "2026-06-11T11:49:25.780Z",
+    "controlDate": "2026-12-01T11:27:07.192Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -290932,7 +291091,7 @@
     "squuid": "5be1a6b6-95f8-4d28-8c97-5f8c073cdcff",
     "name": "Stiftung Christliche Medien, gemeinnützige kirchliche Stiftung privaten Rechts",
     "state": "active",
-    "controlDate": "2019-12-16T13:22:16.031Z",
+    "controlDate": "2026-12-01T11:36:22.858Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -293133,7 +293292,7 @@
     "squuid": "5be1a6b6-bdee-4280-b111-59069372eb00",
     "name": "Stiftung Der Rotarier",
     "state": "active",
-    "controlDate": "2020-01-08T13:12:02.681Z",
+    "controlDate": "2026-12-01T11:37:01.497Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -297658,7 +297817,7 @@
     "squuid": "5be1a6b6-2014-4f1a-9166-a8561d2ee571",
     "name": "Stella Finanz AG",
     "state": "active",
-    "controlDate": "2026-06-11T11:49:40.360Z",
+    "controlDate": "2026-12-01T11:34:00.150Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -300434,7 +300593,7 @@
     "squuid": "5be1a6b6-529d-43ba-9a64-b54ccf68776a",
     "name": "Ströer Next Publishing GmbH",
     "state": "active",
-    "controlDate": "2026-06-12T08:21:13.200Z",
+    "controlDate": "2026-12-01T12:23:20.180Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -303036,7 +303195,7 @@
     "squuid": "5e4fad5d-e90b-497f-a499-881e76ed9e4c",
     "name": "Stone FH GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T13:17:01.825Z",
+    "controlDate": "2026-12-01T11:48:39.166Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -303675,6 +303834,8 @@
     "squuid": "6afdbc9b-813a-4d4e-b7e7-dbe52088e56b",
     "name": "Viessmann Generations Group GmbH & Co. KG",
     "state": "active",
+    "controlDate": "2026-12-01T11:09:42.529Z",
+    "limitedPartnership": true,
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -304180,7 +304341,7 @@
     "squuid": "636b7801-6459-4bbb-aa83-5cdb295f92e0",
     "name": "Steger-Bruhn GbR",
     "state": "active",
-    "controlDate": "2026-06-11T11:48:10.986Z",
+    "controlDate": "2026-12-01T11:26:02.264Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -304830,6 +304991,7 @@
     "squuid": "5f055f9c-6b52-4d1c-af70-b2cc0b3055a0",
     "name": "Stiftung Christliche Werte leben",
     "state": "active",
+    "controlDate": "2026-12-01T11:36:34.482Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -305522,7 +305684,7 @@
     "squuid": "61544865-7df5-4578-968a-828e93f8c0ba",
     "name": "Stingray Germany GmbH",
     "state": "active",
-    "controlDate": "2026-06-11T13:14:08.366Z",
+    "controlDate": "2026-12-01T11:45:38.287Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -306671,6 +306833,7 @@
     "squuid": "6afef0a8-9a94-49d2-8fbc-f19fbb864451",
     "name": "Morgan Stanley & Co. International plc.",
     "state": "active",
+    "controlDate": "2026-12-01T10:53:48.795Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -306919,6 +307082,7 @@
     "squuid": "6afef033-1aa8-42ba-93c8-270de58f3e75",
     "name": "Ancat Holding GmbH",
     "state": "active",
+    "controlDate": "2026-12-01T10:47:17.040Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -309076,6 +309240,7 @@
     "squuid": "6818c714-62ad-4dbb-b632-16e1b0a531b5",
     "name": "Stichting De Zeven Eycken (Familie Baert)",
     "state": "active",
+    "controlDate": "2026-12-01T11:34:41.227Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",

@@ -265,15 +265,6 @@
     {
       "type": "operate",
       "held": {
-        "name": "Backnanger Kreiszeitung",
-        "squuid": "5be1a6b1-aaff-4237-946c-4376012d474b"
-      },
-      "squuid": "5e3c244f-ee57-49e9-b70d-b1b346ed989f",
-      "state": "active"
-    },
-    {
-      "type": "operate",
-      "held": {
         "name": "Gäubote",
         "squuid": "5be1a6b1-7278-4fde-b889-dfcbd99438c9"
       },

@@ -639,6 +639,24 @@
       },
       "squuid": "6749d6fc-59da-42b7-b441-66700ade3a5d",
       "state": "active"
+    },
+    {
+      "type": "operate",
+      "held": {
+        "name": "Backnanger Kreiszeitung",
+        "squuid": "5be1a6b1-aaff-4237-946c-4376012d474b"
+      },
+      "squuid": "6b0eb9cc-806e-4d75-b77a-4b3eb0808fb9",
+      "state": "active"
+    },
+    {
+      "type": "operate",
+      "held": {
+        "name": "www.bkz.de",
+        "squuid": "5be1a6b1-6cac-4af0-86cb-09a9abf2f971"
+      },
+      "squuid": "6b0ebae2-3d4b-4c35-82a9-ad895d00f1ac",
+      "state": "active"
     }
   ],
   "credits": "IJK",

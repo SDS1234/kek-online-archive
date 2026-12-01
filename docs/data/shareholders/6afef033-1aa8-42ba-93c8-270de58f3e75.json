@@ -1,6 +1,4 @@
 {
-  "name": "Ancat Holding GmbH",
-  "squuid": "6afef033-1aa8-42ba-93c8-270de58f3e75",
   "owns": [
     {
       "type": "own",
@@ -14,6 +12,14 @@
     }
   ],
   "state": "active",
+  "city": "Frankfurt/M.",
+  "pseudoCompany": false,
+  "street": "Amelia-Mary-Earhart-Str.",
+  "name": "Ancat Holding GmbH",
+  "naturalPerson": false,
+  "squuid": "6afef033-1aa8-42ba-93c8-270de58f3e75",
+  "controlDate": "2026-12-01T10:47:17.040Z",
+  "streetNumber": "8",
   "organizations": [
     {
       "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -25,5 +31,6 @@
       "name": "DL",
       "type": "organization"
     }
-  ]
+  ],
+  "zipcode": "60549"
 }

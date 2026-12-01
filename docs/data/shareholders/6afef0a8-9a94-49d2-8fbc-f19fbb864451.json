@@ -1,6 +1,4 @@
 {
-  "name": "Morgan Stanley & Co. International plc.",
-  "squuid": "6afef0a8-9a94-49d2-8fbc-f19fbb864451",
   "owns": [
     {
       "type": "own",
@@ -14,6 +12,12 @@
     }
   ],
   "state": "active",
+  "city": "Wilmington (USA)",
+  "pseudoCompany": false,
+  "name": "Morgan Stanley & Co. International plc.",
+  "naturalPerson": false,
+  "squuid": "6afef0a8-9a94-49d2-8fbc-f19fbb864451",
+  "controlDate": "2026-12-01T10:53:48.795Z",
   "organizations": [
     {
       "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
