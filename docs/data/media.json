@@ -423,7 +423,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-10-07T08:35:38.219Z",
+    "controlDate": "2026-12-02T11:42:48.936Z",
     "state": "active"
   },
   {
@@ -3391,7 +3391,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-09-17T09:07:01.886Z",
+    "controlDate": "2026-12-02T10:52:55.364Z",
     "state": "active"
   },
   {
@@ -4705,7 +4705,7 @@
     "rfStatewide": false,
     "name": "Sindelfinger Zeitung - Böblinger Zeitung",
     "type": "print",
-    "controlDate": "2026-11-26T10:37:32.731Z",
+    "controlDate": "2026-12-02T10:16:25.840Z",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
       "name": "Online Medienangebot",
@@ -4823,7 +4823,7 @@
     "rfStatewide": false,
     "name": "Winnender Zeitung",
     "type": "print",
-    "controlDate": "2026-06-16T12:25:49.056Z",
+    "controlDate": "2026-12-02T10:42:07.371Z",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
       "name": "Online Medienangebot",
@@ -4851,7 +4851,7 @@
     "rfStatewide": false,
     "name": "Schorndorfer Nachrichten",
     "type": "print",
-    "controlDate": "2026-06-16T12:25:16.803Z",
+    "controlDate": "2026-12-02T10:10:22.451Z",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
       "name": "Online Medienangebot",
@@ -4879,7 +4879,7 @@
     "rfStatewide": false,
     "name": "Welzheimer Zeitung",
     "type": "print",
-    "controlDate": "2026-06-16T12:25:42.079Z",
+    "controlDate": "2026-12-02T10:40:43.168Z",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
       "name": "Online Medienangebot",
@@ -5198,7 +5198,7 @@
     "rfStatewide": false,
     "name": "Fellbacher Zeitung",
     "type": "print",
-    "controlDate": "2026-06-18T14:21:25.600Z",
+    "controlDate": "2026-12-01T16:59:12.536Z",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
       "name": "Online Medienangebot",
@@ -5226,7 +5226,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-19T13:18:36.800Z",
+    "controlDate": "2026-12-02T09:30:12.694Z",
     "state": "active"
   },
   {
@@ -5244,7 +5244,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-07-15T09:16:35.931Z",
+    "controlDate": "2026-12-02T11:21:06.345Z",
     "state": "active"
   },
   {
@@ -5286,7 +5286,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-12T09:31:33.119Z",
+    "controlDate": "2026-12-01T16:09:18.593Z",
     "state": "active"
   },
   {
@@ -18684,7 +18684,7 @@
     "name": "www.fellbacher-zeitung.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-07-14T09:41:12.985Z",
+    "controlDate": "2026-12-02T10:54:04.483Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -21337,7 +21337,7 @@
     "name": "www.freies-wort.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-12T09:46:00.071Z",
+    "controlDate": "2026-12-02T11:12:20.669Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -31839,7 +31839,7 @@
     "name": "www.mhsdigital.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-07-15T09:44:05.801Z",
+    "controlDate": "2026-12-02T11:24:26.281Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -40472,7 +40472,7 @@
     "name": "www.suedthueringer-zeitung.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-12T09:46:43.149Z",
+    "controlDate": "2026-12-02T11:50:46.133Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -42652,7 +42652,7 @@
     }
   },
   {
-    "state": "active",
+    "state": "archived",
     "squuid": "65e71b89-032e-4a2b-bfb4-d14508f230cf",
     "organization": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -43037,7 +43037,7 @@
     "name": "Wirtschaft in Baden-Württemberg",
     "rfPublicPrivate": false,
     "type": "print",
-    "controlDate": "2026-06-12T09:31:21.804Z",
+    "controlDate": "2026-12-01T16:09:04.598Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -77087,7 +77087,7 @@
     "rfStatewide": false,
     "name": "Waiblinger Kreiszeitung",
     "type": "print",
-    "controlDate": "2026-06-16T12:25:28.973Z",
+    "controlDate": "2026-12-02T10:40:08.214Z",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
       "name": "Online Medienangebot",
@@ -77115,7 +77115,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-16T12:25:57.940Z",
+    "controlDate": "2026-12-02T11:59:59.638Z",
     "state": "active"
   },
   {
@@ -92218,7 +92218,7 @@
     "rfStatewide": false,
     "name": "Gäubote",
     "type": "print",
-    "controlDate": "2026-06-12T16:03:54.496Z",
+    "controlDate": "2026-12-01T17:06:56.796Z",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
       "name": "Online Medienangebot",
@@ -92681,7 +92681,7 @@
     "rfStatewide": false,
     "name": "Leonberger Kreiszeitung",
     "type": "print",
-    "controlDate": "2026-06-12T09:31:01.880Z",
+    "controlDate": "2026-12-01T16:06:35.611Z",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
       "name": "Online Medienangebot",
@@ -95120,7 +95120,7 @@
     "rfStatewide": false,
     "name": "MZ Marbacher Zeitung",
     "type": "print",
-    "controlDate": "2025-06-25T14:27:46.385Z",
+    "controlDate": "2026-12-02T09:44:47.736Z",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
       "name": "Online Medienangebot",
@@ -95698,7 +95698,7 @@
     "rfStatewide": false,
     "name": "Kreiszeitung Böblinger Bote",
     "type": "print",
-    "controlDate": "2026-10-27T11:36:51.160Z",
+    "controlDate": "2026-12-01T17:17:24.585Z",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
       "name": "Online Medienangebot",
@@ -96644,7 +96644,7 @@
     "rfStatewide": false,
     "name": "Stuttgarter Nachrichten",
     "type": "print",
-    "controlDate": "2026-06-12T09:23:15.787Z",
+    "controlDate": "2026-12-02T10:33:40.162Z",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
       "name": "Online Medienangebot",
@@ -96672,7 +96672,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-12T09:25:01.478Z",
+    "controlDate": "2026-12-02T10:46:27.835Z",
     "state": "active"
   },
   {
@@ -96693,7 +96693,7 @@
     "rfStatewide": false,
     "name": "Stuttgarter Zeitung",
     "type": "print",
-    "controlDate": "2026-06-12T09:31:12.490Z",
+    "controlDate": "2026-12-02T10:35:02.026Z",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
       "name": "Online Medienangebot",
@@ -96721,7 +96721,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-12T09:31:45.290Z",
+    "controlDate": "2026-12-01T16:16:07.514Z",
     "state": "active"
   },
   {
@@ -106663,7 +106663,7 @@
     "rfStatewide": false,
     "name": "Kornwestheimer Zeitung",
     "type": "print",
-    "controlDate": "2026-06-19T13:18:42.679Z",
+    "controlDate": "2026-12-01T17:13:20.553Z",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
       "name": "Online Medienangebot",
@@ -122815,7 +122815,7 @@
   },
   {
     "pressPublishingIntervals": 312,
-    "state": "active",
+    "state": "archived",
     "squuid": "5be1a6b1-be7d-43cc-94e3-d5b84c68d74b",
     "organization": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -137961,7 +137961,7 @@
     "name": "www.studio47.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-12T08:54:40.309Z",
+    "controlDate": "2026-12-01T12:40:52.006Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -165497,7 +165497,7 @@
     "name": "www.stuttgarter-wochenblatt.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-12T09:25:13.258Z",
+    "controlDate": "2026-12-01T16:00:41.915Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -165821,7 +165821,7 @@
     "name": "Sport am Wochenende",
     "rfPublicPrivate": false,
     "type": "print",
-    "controlDate": "2026-06-12T09:22:59.900Z",
+    "controlDate": "2026-12-01T16:08:38.126Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -169993,7 +169993,7 @@
     "name": "www.radioleipzig.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-09-16T14:56:34.897Z",
+    "controlDate": "2026-12-01T15:52:14.767Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
