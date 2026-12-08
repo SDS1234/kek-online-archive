@@ -46365,7 +46365,7 @@
     "name": "Energy gesamt (MVM)",
     "type": "radio",
     "squuid": "6aede724-b847-4a76-a2fa-16bf552a2276",
-    "state": "active"
+    "state": "archived"
   },
   {
     "pressPublishingIntervals": 4,
@@ -81731,7 +81731,7 @@
       "fullName": "Bayerische Landeszentrale für neue Medien"
     },
     "rfStatewide": false,
-    "name": "Mega 80s (BLM)",
+    "name": "Radio Kö ",
     "rfPublicPrivate": false,
     "rfBroadcastStatus": {
       "squuid": "5be1a6ad-6a90-49bf-9940-ae4616389a88",
@@ -144051,7 +144051,7 @@
       "fullName": "Bayerische Landeszentrale für neue Medien"
     },
     "rfStatewide": true,
-    "name": "Absolut TOP",
+    "name": "Absolut TOP 2000er",
     "rfPublicPrivate": false,
     "rfBroadcastStatus": {
       "squuid": "5be1a6ad-6a90-49bf-9940-ae4616389a88",

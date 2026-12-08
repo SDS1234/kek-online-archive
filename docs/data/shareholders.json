@@ -8529,7 +8529,7 @@
     "name": "ProSiebenSat.1 Media SE",
     "state": "active",
     "controlDate": "2026-11-19T12:08:28.014Z",
-    "corporationName": "ProSiebenSat.1",
+    "corporationName": "ProSiebenSat.1 (MFE)",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -9325,7 +9325,7 @@
         "type": "organization"
       }
     ],
-    "corporationName": ""
+    "corporationName": "Burda"
   },
   {
     "squuid": "68652d1e-05d2-4561-a5d3-5982f7f34702",
@@ -11148,7 +11148,7 @@
     "name": "The Walt Disney Company",
     "state": "active",
     "controlDate": "2026-12-03T16:10:58.703Z",
-    "corporationName": "",
+    "corporationName": "Disney",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -36205,7 +36205,7 @@
     "name": "Verlagsgruppe Georg von Holtzbrinck GmbH",
     "state": "active",
     "controlDate": "2026-06-14T10:47:07.320Z",
-    "corporationName": "Verlagsgruppe Georg von Holtzbrink",
+    "corporationName": "Verlagsgruppe Georg von Holtzbrinck",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -54518,6 +54518,7 @@
     "squuid": "5e5f8980-afd2-4344-9dc7-f6d430321d7f",
     "name": "Streubesitz an der Paramount Global, Inc.",
     "state": "active",
+    "corporationName": "Skydance",
     "organizations": [
       {
         "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
@@ -58746,7 +58747,7 @@
     "name": "Warner Bros. Discovery, Inc.",
     "state": "active",
     "controlDate": "2026-10-07T07:22:19.903Z",
-    "corporationName": "Discovery",
+    "corporationName": "Skydance",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -83070,7 +83071,7 @@
         "state": "active",
         "held": {
           "squuid": "5be1a6b1-ce54-424d-ae21-670f5ab72f93",
-          "name": "Mega 80s (BLM)"
+          "name": "Radio Kö "
         }
       },
       {
@@ -99295,7 +99296,7 @@
     "name": "Rheinische Post Mediengruppe GmbH",
     "state": "active",
     "controlDate": "2026-11-24T14:27:27.258Z",
-    "corporationName": "Rheinisch-Bergische Verl.-Ges.",
+    "corporationName": "Rheinische Post Mediengruppe",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -138610,7 +138611,7 @@
         "state": "active",
         "held": {
           "squuid": "692042ac-c700-4444-ae7f-204a965457fc",
-          "name": "Absolut TOP"
+          "name": "Absolut TOP 2000er"
         }
       },
       {
@@ -199317,6 +199318,7 @@
     "name": "Paramount Global, Inc.",
     "state": "active",
     "controlDate": "2026-11-18T10:01:44.139Z",
+    "corporationName": "Skydance",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -199752,6 +199754,7 @@
         "type": "organization"
       }
     ],
+    "corporationName": "Bertelsmann",
     "operates": [
       {
         "squuid": "61e6a09f-3746-40c9-b2f6-d30825e82d6c",
@@ -280012,7 +280015,7 @@
     "name": "NOZ MEDIEN Verlags GmbH",
     "state": "active",
     "controlDate": "2026-11-16T12:43:57.224Z",
-    "corporationName": "NOZ Medien",
+    "corporationName": "NOZ/mh:n MEDIEN",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
