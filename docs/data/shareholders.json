@@ -23937,12 +23937,6 @@
         "type": "organization"
       },
       {
-        "squuid": "5b0830c1-8ded-40dd-9d37-2a1a21efaff5",
-        "name": "BLM",
-        "fullName": "Bayerische Landeszentrale für neue Medien",
-        "type": "organization"
-      },
-      {
         "squuid": "5b0830d3-6eed-43cd-8b57-958937d68a9f",
         "name": "Medienanstalt Hessen",
         "fullName": "Medienanstalt Hessen",
@@ -29840,12 +29834,6 @@
         "squuid": "5b0830ad-2ee5-49b4-b028-a4613bb01c2e",
         "name": "mabb",
         "fullName": "Medienanstalt Berlin-Brandenburg",
-        "type": "organization"
-      },
-      {
-        "squuid": "5b0830c1-8ded-40dd-9d37-2a1a21efaff5",
-        "name": "BLM",
-        "fullName": "Bayerische Landeszentrale für neue Medien",
         "type": "organization"
       },
       {
@@ -43962,14 +43950,9 @@
     "state": "active",
     "organizations": [
       {
-        "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-        "name": "DL",
-        "type": "organization"
-      },
-      {
-        "squuid": "5b0830c1-8ded-40dd-9d37-2a1a21efaff5",
-        "name": "BLM",
-        "fullName": "Bayerische Landeszentrale für neue Medien",
+        "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+        "name": "GGS",
+        "fullName": "Gemeinsame Geschaeftsstelle",
         "type": "organization"
       }
     ]
@@ -92082,12 +92065,6 @@
         "type": "organization"
       },
       {
-        "squuid": "5b0830c1-8ded-40dd-9d37-2a1a21efaff5",
-        "name": "BLM",
-        "fullName": "Bayerische Landeszentrale für neue Medien",
-        "type": "organization"
-      },
-      {
         "squuid": "5b0830d3-6eed-43cd-8b57-958937d68a9f",
         "name": "Medienanstalt Hessen",
         "fullName": "Medienanstalt Hessen",
@@ -92509,12 +92486,6 @@
         "squuid": "5b0830ad-2ee5-49b4-b028-a4613bb01c2e",
         "name": "mabb",
         "fullName": "Medienanstalt Berlin-Brandenburg",
-        "type": "organization"
-      },
-      {
-        "squuid": "5b0830c1-8ded-40dd-9d37-2a1a21efaff5",
-        "name": "BLM",
-        "fullName": "Bayerische Landeszentrale für neue Medien",
         "type": "organization"
       },
       {
@@ -97911,7 +97882,7 @@
     "name": "Verlag Nürnberger Presse Druckhaus Nürnberg GmbH & Co. KG",
     "limitedPartnership": true,
     "squuid": "5be1a6b6-dbc4-427d-afe3-fd230ac2eeb8",
-    "controlDate": "2026-06-15T09:23:37.786Z",
+    "controlDate": "2026-12-08T20:08:00.543Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -99001,12 +98972,6 @@
         "squuid": "5b0830ad-2ee5-49b4-b028-a4613bb01c2e",
         "name": "mabb",
         "fullName": "Medienanstalt Berlin-Brandenburg",
-        "type": "organization"
-      },
-      {
-        "squuid": "5b0830c1-8ded-40dd-9d37-2a1a21efaff5",
-        "name": "BLM",
-        "fullName": "Bayerische Landeszentrale für neue Medien",
         "type": "organization"
       },
       {
@@ -113106,12 +113071,6 @@
         "type": "organization"
       },
       {
-        "squuid": "5b0830c1-8ded-40dd-9d37-2a1a21efaff5",
-        "name": "BLM",
-        "fullName": "Bayerische Landeszentrale für neue Medien",
-        "type": "organization"
-      },
-      {
         "squuid": "5b0830d3-6eed-43cd-8b57-958937d68a9f",
         "name": "Medienanstalt Hessen",
         "fullName": "Medienanstalt Hessen",
@@ -113199,12 +113158,6 @@
         "squuid": "5b0830ad-2ee5-49b4-b028-a4613bb01c2e",
         "name": "mabb",
         "fullName": "Medienanstalt Berlin-Brandenburg",
-        "type": "organization"
-      },
-      {
-        "squuid": "5b0830c1-8ded-40dd-9d37-2a1a21efaff5",
-        "name": "BLM",
-        "fullName": "Bayerische Landeszentrale für neue Medien",
         "type": "organization"
       },
       {
@@ -113298,12 +113251,6 @@
         "type": "organization"
       },
       {
-        "squuid": "5b0830c1-8ded-40dd-9d37-2a1a21efaff5",
-        "name": "BLM",
-        "fullName": "Bayerische Landeszentrale für neue Medien",
-        "type": "organization"
-      },
-      {
         "squuid": "5b0830d3-6eed-43cd-8b57-958937d68a9f",
         "name": "Medienanstalt Hessen",
         "fullName": "Medienanstalt Hessen",
@@ -113394,12 +113341,6 @@
         "type": "organization"
       },
       {
-        "squuid": "5b0830c1-8ded-40dd-9d37-2a1a21efaff5",
-        "name": "BLM",
-        "fullName": "Bayerische Landeszentrale für neue Medien",
-        "type": "organization"
-      },
-      {
         "squuid": "5b0830d3-6eed-43cd-8b57-958937d68a9f",
         "name": "Medienanstalt Hessen",
         "fullName": "Medienanstalt Hessen",
@@ -113487,12 +113428,6 @@
         "squuid": "5b0830ad-2ee5-49b4-b028-a4613bb01c2e",
         "name": "mabb",
         "fullName": "Medienanstalt Berlin-Brandenburg",
-        "type": "organization"
-      },
-      {
-        "squuid": "5b0830c1-8ded-40dd-9d37-2a1a21efaff5",
-        "name": "BLM",
-        "fullName": "Bayerische Landeszentrale für neue Medien",
         "type": "organization"
       },
       {
@@ -151230,12 +151165,6 @@
         "type": "organization"
       },
       {
-        "squuid": "5b0830c1-8ded-40dd-9d37-2a1a21efaff5",
-        "name": "BLM",
-        "fullName": "Bayerische Landeszentrale für neue Medien",
-        "type": "organization"
-      },
-      {
         "squuid": "5b0830d3-6eed-43cd-8b57-958937d68a9f",
         "name": "Medienanstalt Hessen",
         "fullName": "Medienanstalt Hessen",
@@ -153817,12 +153746,6 @@
         "squuid": "5b0830ad-2ee5-49b4-b028-a4613bb01c2e",
         "name": "mabb",
         "fullName": "Medienanstalt Berlin-Brandenburg",
-        "type": "organization"
-      },
-      {
-        "squuid": "5b0830c1-8ded-40dd-9d37-2a1a21efaff5",
-        "name": "BLM",
-        "fullName": "Bayerische Landeszentrale für neue Medien",
         "type": "organization"
       },
       {
@@ -157302,12 +157225,6 @@
         "squuid": "5b0830ad-2ee5-49b4-b028-a4613bb01c2e",
         "name": "mabb",
         "fullName": "Medienanstalt Berlin-Brandenburg",
-        "type": "organization"
-      },
-      {
-        "squuid": "5b0830c1-8ded-40dd-9d37-2a1a21efaff5",
-        "name": "BLM",
-        "fullName": "Bayerische Landeszentrale für neue Medien",
         "type": "organization"
       },
       {
@@ -209912,12 +209829,6 @@
         "squuid": "5b0830ad-2ee5-49b4-b028-a4613bb01c2e",
         "name": "mabb",
         "fullName": "Medienanstalt Berlin-Brandenburg",
-        "type": "organization"
-      },
-      {
-        "squuid": "5b0830c1-8ded-40dd-9d37-2a1a21efaff5",
-        "name": "BLM",
-        "fullName": "Bayerische Landeszentrale für neue Medien",
         "type": "organization"
       },
       {
