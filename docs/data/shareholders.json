@@ -665,7 +665,7 @@
     "squuid": "5dee68f3-343a-49d2-bf97-911271f85794",
     "name": "VRM Holding Verwaltungs-GmbH",
     "state": "active",
-    "controlDate": "2026-06-14T13:53:25.563Z",
+    "controlDate": "2026-12-09T11:40:42.351Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -7725,7 +7725,7 @@
     "squuid": "5be1a6b6-9111-4289-915f-4a540b30198b",
     "name": "Warner Media International Ltd.",
     "state": "active",
-    "controlDate": "2026-06-15T09:28:53.059Z",
+    "controlDate": "2026-12-09T12:10:41.618Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -7743,7 +7743,7 @@
     "squuid": "5be1a6b6-1318-4282-ac27-12284431ce4e",
     "name": "Warner Communications LLC",
     "state": "active",
-    "controlDate": "2026-06-15T09:28:29.781Z",
+    "controlDate": "2026-12-09T12:10:27.154Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -7774,7 +7774,7 @@
     "squuid": "5be1a6b6-0d74-4d7f-a7eb-c311f1884543",
     "name": "Warner Media LLC",
     "state": "active",
-    "controlDate": "2026-06-15T09:29:10.694Z",
+    "controlDate": "2026-12-09T12:10:50.707Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -35220,7 +35220,7 @@
     "squuid": "69383cb1-63ca-4590-ba49-52c106895c0d",
     "name": "von Bismarck Beteiligungs GmbH",
     "state": "active",
-    "controlDate": "2026-06-14T12:42:05.188Z",
+    "controlDate": "2026-12-09T10:04:53.176Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -48105,7 +48105,7 @@
     "squuid": "6866b2be-2d8e-4baa-90b3-46dfd461b29e",
     "name": "Wartburg-Radio 96.5, Offener Hörfunkkanal Eisenach e. V.",
     "state": "active",
-    "controlDate": "2026-06-15T09:34:13.559Z",
+    "controlDate": "2026-12-09T12:18:43.876Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -58729,7 +58729,7 @@
     "squuid": "5be1a6b6-fde0-477e-bfdd-f31e32676b3b",
     "name": "Warner Bros. Discovery, Inc.",
     "state": "active",
-    "controlDate": "2026-10-07T07:22:19.903Z",
+    "controlDate": "2026-12-09T12:09:26.122Z",
     "corporationName": "Skydance",
     "organizations": [
       {
@@ -65885,7 +65885,7 @@
     "squuid": "5f8ed9d0-98ae-4ce9-916b-650813a60ae2",
     "name": "WB Verwaltungsgesellschaft mbH",
     "state": "active",
-    "controlDate": "2026-06-15T09:36:45.142Z",
+    "controlDate": "2026-12-09T12:29:23.373Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -68735,7 +68735,7 @@
     "squuid": "63f3771e-3249-4b1e-b6c9-9b87f8f3783f",
     "name": "Vykup Holdings Ltd.",
     "state": "active",
-    "controlDate": "2026-06-14T13:03:47.910Z",
+    "controlDate": "2026-12-09T11:52:34.237Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -71326,7 +71326,7 @@
     "squuid": "5be1a6b6-0820-4da3-a7ee-fa181a4628f5",
     "name": "Wartburg Verlag GmbH",
     "state": "active",
-    "controlDate": "2026-06-15T09:31:10.066Z",
+    "controlDate": "2026-12-09T12:13:30.876Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -71356,7 +71356,7 @@
         "state": "active",
         "held": {
           "squuid": "5be1a6b1-7ec2-42f3-89e3-430178c41d86",
-          "name": "www.glaube-und-heimat.de"
+          "name": "www.meine-kirchenzeitung.de"
         }
       }
     ]
@@ -83688,7 +83688,7 @@
     "name": "W. Jahn Verlag GmbH & Co. KG",
     "limitedPartnership": true,
     "squuid": "5be1a6b6-f256-4817-aa51-ee51e2713500",
-    "controlDate": "2026-06-14T13:27:14.661Z",
+    "controlDate": "2026-12-09T12:00:32.341Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -87564,7 +87564,7 @@
     "name": "VOGTLAND RADIO Rundfunkgesellschaft mbH",
     "limitedPartnership": false,
     "squuid": "5be1a6b6-343e-46d7-9aab-c7b74b37d1ab",
-    "controlDate": "2026-06-14T12:38:52.131Z",
+    "controlDate": "2026-12-09T09:59:56.732Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -92039,7 +92039,7 @@
     "squuid": "5eb2aced-af4f-4e1a-858c-6430bc0360b2",
     "name": "von Bothmer Familiengesellschaft mbH & Co. KG",
     "state": "active",
-    "controlDate": "2026-06-14T12:44:07.497Z",
+    "controlDate": "2026-12-09T10:05:43.509Z",
     "limitedPartnership": true,
     "organizations": [
       {
@@ -92642,7 +92642,7 @@
     "squuid": "5ef31557-abdd-45d9-bdc6-8796455477ba",
     "name": "Wandel Solar Asset GmbH & Co. KG",
     "state": "active",
-    "controlDate": "2026-06-14T13:34:35.447Z",
+    "controlDate": "2026-12-09T12:08:14.476Z",
     "limitedPartnership": true,
     "organizations": [
       {
@@ -93485,7 +93485,7 @@
     "squuid": "5be1a6b6-f944-4eec-a6bd-195c68d65997",
     "name": "Walter GmbH",
     "state": "active",
-    "controlDate": "2026-06-14T13:35:40.873Z",
+    "controlDate": "2026-12-09T12:07:53.100Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -94352,7 +94352,7 @@
     "squuid": "5be1a6b6-e0df-4a8c-b33b-e5096940d889",
     "name": "W. Engelhard GmbH. & Co., Kommanditgesellschaft, Betriebs- und Verwaltungsgesellschaft",
     "state": "active",
-    "controlDate": "2026-06-14T13:24:54.338Z",
+    "controlDate": "2026-12-09T11:55:36.015Z",
     "limitedPartnership": true,
     "organizations": [
       {
@@ -100622,7 +100622,7 @@
     "squuid": "5be1a6b6-5bc7-43dc-b198-fb238ef34534",
     "name": "VRM Rundfunk Holding GmbH & Co. KG",
     "state": "active",
-    "controlDate": "2026-06-14T13:51:24.341Z",
+    "controlDate": "2026-12-09T11:43:36.603Z",
     "limitedPartnership": true,
     "organizations": [
       {
@@ -101418,7 +101418,7 @@
     "squuid": "5be1a6b6-8286-49ae-9eac-daef8db7916a",
     "name": "Vogelsang Beteiligungs GmbH & Co. KG",
     "state": "active",
-    "controlDate": "2026-06-14T12:26:47.980Z",
+    "controlDate": "2026-12-09T09:59:31.431Z",
     "limitedPartnership": true,
     "organizations": [
       {
@@ -117856,7 +117856,7 @@
     "squuid": "5eb29fd8-7247-48c8-97f5-fd3abbb3ea33",
     "name": "Vogelsang Verwaltungs GmbH",
     "state": "active",
-    "controlDate": "2026-06-14T12:26:37.752Z",
+    "controlDate": "2026-12-09T09:57:04.074Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -123530,7 +123530,7 @@
     "squuid": "5be1a6b6-5346-4ec5-825e-9b48f03f6525",
     "name": "von Reiswitz UG (haftungsbeschränkt)",
     "state": "active",
-    "controlDate": "2026-06-14T12:45:31.721Z",
+    "controlDate": "2026-12-09T10:09:01.898Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -141780,7 +141780,7 @@
     "name": "VRM Mittelhessen Holding GmbH & Co KG",
     "limitedPartnership": true,
     "squuid": "5be1a6b6-9c81-4e27-8fd5-9a2ac9fddbdb",
-    "controlDate": "2026-06-15T09:02:13.146Z",
+    "controlDate": "2026-12-09T11:41:58.017Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -142662,7 +142662,7 @@
     "name": "VRM GmbH & Co. KG",
     "limitedPartnership": true,
     "squuid": "5be1a6b6-17dc-47b0-87cc-2b1436e1a864",
-    "controlDate": "2026-06-14T14:15:54.813Z",
+    "controlDate": "2026-12-09T11:17:13.222Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -143651,7 +143651,7 @@
     "squuid": "5be1a6b6-dbe8-4cb4-b3d6-fa7bcfa62e45",
     "name": "VRM Wetzlar GmbH",
     "state": "active",
-    "controlDate": "2026-06-14T13:39:30.248Z",
+    "controlDate": "2026-12-09T11:44:51.486Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -144194,7 +144194,7 @@
     "squuid": "5be1a6b6-ef85-4f4b-88f1-69d0d1eedc57",
     "name": "VRM Holding GmbH & Co KG",
     "state": "active",
-    "controlDate": "2026-06-14T13:53:32.353Z",
+    "controlDate": "2026-12-09T11:40:49.278Z",
     "limitedPartnership": true,
     "organizations": [
       {
@@ -155207,7 +155207,7 @@
     "squuid": "5f9a91f5-0e1f-4b89-bbf9-a7ab39390a5d",
     "name": "Wandel Solar Projekt GmbH",
     "state": "active",
-    "controlDate": "2026-06-14T13:34:23.506Z",
+    "controlDate": "2026-12-09T12:09:00.204Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -159877,7 +159877,7 @@
     "squuid": "62010088-4eb1-48d2-ac78-73a672884598",
     "name": "VP Exploitatie N. V.",
     "state": "active",
-    "controlDate": "2026-06-14T12:47:54.473Z",
+    "controlDate": "2026-12-09T10:10:04.740Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -178280,7 +178280,7 @@
     "squuid": "5d306b00-fd6f-48e9-9f73-3b50a96e77d2",
     "name": "WAZ Ausland Holding GmbH",
     "state": "active",
-    "controlDate": "2026-06-15T09:35:10.360Z",
+    "controlDate": "2026-12-09T12:28:29.029Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -183082,7 +183082,7 @@
     "squuid": "68358c71-ccea-427c-92f7-fd5986bf353d",
     "name": "Wachholtz Beteiligungen GmbH & Co. KG",
     "state": "active",
-    "controlDate": "2026-06-14T13:33:22.983Z",
+    "controlDate": "2026-12-09T12:04:26.739Z",
     "limitedPartnership": true,
     "organizations": [
       {
@@ -184782,7 +184782,7 @@
     "squuid": "5e1dbf24-64ce-4ec7-9735-d1a9a050586d",
     "name": "WBVZ Verwaltungs GmbH",
     "state": "active",
-    "controlDate": "2026-06-15T09:38:49.491Z",
+    "controlDate": "2026-12-09T12:30:16.579Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -188246,7 +188246,7 @@
     "squuid": "61e17045-769e-41f2-bc75-6aec7853ce0d",
     "name": "WB-Verwaltungs-GmbH",
     "state": "active",
-    "controlDate": "2026-06-15T09:37:39.220Z",
+    "controlDate": "2026-12-09T12:29:50.521Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -190372,7 +190372,7 @@
     "squuid": "63d14cb5-6e52-4ecd-9d94-8b13d2af44d1",
     "name": "VSW Verlag Schlossbote/Werbekurier Verwaltungs-GmbH",
     "state": "active",
-    "controlDate": "2026-06-14T12:56:35.727Z",
+    "controlDate": "2026-12-09T11:48:23.515Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -190532,7 +190532,7 @@
     "name": "VSW Verlag Schlossbote/Werbekurier GmbH & Co. KG",
     "limitedPartnership": true,
     "squuid": "63d14c6a-eb7e-496c-a1c0-ec80e1d2e971",
-    "controlDate": "2026-06-14T12:56:41.561Z",
+    "controlDate": "2026-12-09T11:48:28.900Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -190976,7 +190976,7 @@
     "name": "VWP Verlag für Werbe-Publikationen GmbH & Co. KG",
     "limitedPartnership": true,
     "squuid": "63d14e49-cf24-450e-8eb3-e3acfd00e9b5",
-    "controlDate": "2026-06-14T13:03:10.838Z",
+    "controlDate": "2026-12-09T11:52:10.904Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -191429,7 +191429,7 @@
     "squuid": "63d14f06-e7dd-48a1-ada6-0dccb636dc8c",
     "name": "VWP Verlag für Werbe-Publikationen Verwaltungs GmbH",
     "state": "active",
-    "controlDate": "2026-06-14T13:03:03.158Z",
+    "controlDate": "2026-12-09T11:52:04.716Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -191541,7 +191541,7 @@
     "squuid": "684a7e4f-9362-4a4d-a311-5f9f37809ade",
     "name": "Wachholtz Verwaltungsgesellschaft mbH",
     "state": "active",
-    "controlDate": "2026-06-14T13:33:12.411Z",
+    "controlDate": "2026-12-09T12:02:40.021Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -194211,7 +194211,7 @@
     "squuid": "65520718-c94a-4473-b6e3-438962878fc3",
     "name": "vsb VerteilService Bayern GmbH",
     "state": "active",
-    "controlDate": "2026-06-14T12:53:02.069Z",
+    "controlDate": "2026-12-09T11:47:50.410Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -200135,7 +200135,7 @@
     "squuid": "5dfbb428-13f8-42dd-8678-4521f1295f9f",
     "name": "W. Engelhard GmbH",
     "state": "active",
-    "controlDate": "2026-06-14T13:25:16.946Z",
+    "controlDate": "2026-12-09T11:53:03.757Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -203376,7 +203376,7 @@
     "squuid": "5d385f47-63aa-4a79-bd88-dc10abf13377",
     "name": "WB-Beteiligungs-GmbH & Co. KG",
     "state": "active",
-    "controlDate": "2026-06-15T09:37:16.576Z",
+    "controlDate": "2026-12-09T12:29:40.011Z",
     "limitedPartnership": true,
     "organizations": [
       {
@@ -209807,7 +209807,7 @@
     "squuid": "5f081a59-a1e2-47f6-9895-5f2f0a869121",
     "name": "von Bothmer Verwaltungsgesellschaft mbH",
     "state": "active",
-    "controlDate": "2026-06-14T12:42:51.984Z",
+    "controlDate": "2026-12-09T10:05:53.854Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -216899,7 +216899,7 @@
     "squuid": "5be1a6b6-7953-4f49-bce7-0c8bba1f94e4",
     "name": "VRM Rundfunk Beteiligungs GmbH & Co. KG",
     "state": "active",
-    "controlDate": "2026-06-14T13:47:04.780Z",
+    "controlDate": "2026-12-09T11:43:20.120Z",
     "limitedPartnership": true,
     "organizations": [
       {
@@ -235886,7 +235886,7 @@
     "squuid": "5be1a6b6-bda2-4bf5-b6ff-3007ec763f15",
     "name": "VS Medien GmbH",
     "state": "active",
-    "controlDate": "2026-06-14T12:50:54.723Z",
+    "controlDate": "2026-12-09T11:46:40.184Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -248115,7 +248115,7 @@
     "squuid": "5be1a6b6-0f93-4f35-9b21-42a3e80b70aa",
     "name": "Webedia GmbH",
     "state": "active",
-    "controlDate": "2026-06-15T09:39:09.103Z",
+    "controlDate": "2026-12-09T12:30:45.358Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -250038,7 +250038,7 @@
     "squuid": "5fbd1ff9-bde2-41ce-8eeb-e7a36e92ed37",
     "name": "VPC Beteiligungs KG",
     "state": "active",
-    "controlDate": "2026-06-14T12:50:23.446Z",
+    "controlDate": "2026-12-09T10:11:33.872Z",
     "limitedPartnership": true,
     "organizations": [
       {
@@ -256862,7 +256862,7 @@
     "squuid": "5be1a6b6-8ed3-4d94-a2c5-24d994e914b7",
     "name": "Webfail Entertainment GmbH",
     "state": "active",
-    "controlDate": "2026-06-15T09:42:32.782Z",
+    "controlDate": "2026-12-09T12:12:58.287Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -261572,7 +261572,7 @@
     "squuid": "5ef9a950-54f1-486a-a4e3-3473e2ce7b1e",
     "name": "VRM Rundfunk Verwaltungs GmbH",
     "state": "active",
-    "controlDate": "2026-06-14T13:45:51.286Z",
+    "controlDate": "2026-12-09T11:43:56.641Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -272295,7 +272295,7 @@
     "squuid": "5be1a6b6-1a58-4559-a484-43b1c6e79b3a",
     "name": "Webedia S.A.",
     "state": "active",
-    "controlDate": "2026-06-15T09:40:23.604Z",
+    "controlDate": "2026-12-09T12:30:37.698Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -274648,7 +274648,7 @@
     "squuid": "643518e1-72f6-443c-a4e4-dff43503fd27",
     "name": "Vorländer GmbH & Co. KG",
     "state": "active",
-    "controlDate": "2026-06-14T12:46:35.290Z",
+    "controlDate": "2026-12-09T10:09:43.239Z",
     "limitedPartnership": true,
     "organizations": [
       {
@@ -279012,7 +279012,7 @@
     "squuid": "5be1a6b6-7e0d-45d8-a072-cd1e1be833a9",
     "name": "Warner Bros. Entertainment, Inc.",
     "state": "active",
-    "controlDate": "2026-06-15T09:28:12.163Z",
+    "controlDate": "2026-12-09T12:09:43.642Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -290525,7 +290525,7 @@
     "squuid": "5be1a6b6-4a82-48ca-bfb7-aaff783072ab",
     "name": "VWB Media Service Verlag GmbH",
     "state": "active",
-    "controlDate": "2026-06-14T13:02:25.971Z",
+    "controlDate": "2026-12-09T11:51:20.511Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -298818,7 +298818,7 @@
     "squuid": "5ece3fdb-320b-4fc5-be71-52deb817406d",
     "name": "VTG Verwaltungs-Treuhand GmbH",
     "state": "active",
-    "controlDate": "2026-06-14T12:57:21.600Z",
+    "controlDate": "2026-12-09T11:50:22.162Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -312090,7 +312090,7 @@
     "squuid": "686bd6be-192a-4487-8201-8ee97003518b",
     "name": "WarnerMedia Holdings, Inc. ",
     "state": "active",
-    "controlDate": "2026-06-15T09:29:23.063Z",
+    "controlDate": "2026-12-09T12:11:04.759Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
