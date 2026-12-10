@@ -11,7 +11,7 @@
     "name": "Speisekammer",
     "rfPublicPrivate": false,
     "type": "print",
-    "controlDate": "2026-06-15T10:15:21.479Z",
+    "controlDate": "2026-12-09T14:45:26.226Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -17044,7 +17044,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-15T09:48:25.057Z",
+    "controlDate": "2026-12-09T14:22:07.853Z",
     "state": "active"
   },
   {
@@ -22488,7 +22488,7 @@
     "rfStatewide": false,
     "name": "Brot",
     "type": "print",
-    "controlDate": "2026-06-15T10:14:33.047Z",
+    "controlDate": "2026-12-09T14:44:27.678Z",
     "pressKind": "Food",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -22517,7 +22517,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-15T10:15:59.520Z",
+    "controlDate": "2026-12-09T14:46:07.713Z",
     "state": "active"
   },
   {
@@ -22532,7 +22532,7 @@
     "rfStatewide": false,
     "name": "Modellflieger",
     "type": "print",
-    "controlDate": "2026-06-15T10:15:01.542Z",
+    "controlDate": "2026-12-09T14:45:00.037Z",
     "pressKind": "sonstige",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -22561,7 +22561,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-15T10:16:32.379Z",
+    "controlDate": "2026-12-09T14:46:45.153Z",
     "state": "active"
   },
   {
@@ -22624,7 +22624,7 @@
     "rfStatewide": false,
     "name": "Drones",
     "type": "print",
-    "controlDate": "2026-06-15T10:14:39.897Z",
+    "controlDate": "2026-12-09T14:44:35.713Z",
     "pressKind": "sonstige",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -22653,7 +22653,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-15T10:16:09.115Z",
+    "controlDate": "2026-12-09T14:46:23.794Z",
     "state": "active"
   },
   {
@@ -22737,7 +22737,7 @@
     "rfStatewide": false,
     "name": "Trucks & Details",
     "type": "print",
-    "controlDate": "2026-06-15T10:15:40.998Z",
+    "controlDate": "2026-12-09T14:45:46.910Z",
     "pressKind": "sonstige",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -22766,7 +22766,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-15T10:16:48.966Z",
+    "controlDate": "2026-12-09T14:47:03.968Z",
     "state": "active"
   },
   {
@@ -22806,7 +22806,7 @@
     "rfStatewide": false,
     "name": "Einfach Pizza",
     "type": "print",
-    "controlDate": "2026-06-15T10:14:46.278Z",
+    "controlDate": "2026-12-09T14:44:44.204Z",
     "pressKind": "Food",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -22894,7 +22894,7 @@
     "rfStatewide": false,
     "name": "SchiffsModell",
     "type": "print",
-    "controlDate": "2026-06-15T10:15:13.838Z",
+    "controlDate": "2026-12-09T14:45:10.994Z",
     "pressKind": "sonstige",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -22923,7 +22923,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-15T10:16:41.173Z",
+    "controlDate": "2026-12-09T14:46:55.608Z",
     "state": "active"
   },
   {
@@ -23007,7 +23007,7 @@
     "rfStatewide": false,
     "name": "Teddys kreativ",
     "type": "print",
-    "controlDate": "2026-06-15T10:15:31.646Z",
+    "controlDate": "2026-12-09T14:45:36.338Z",
     "pressKind": "sonstige",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -31335,7 +31335,7 @@
     "name": "www.pc-magazin.de/pcgo",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-15T10:07:58.456Z",
+    "controlDate": "2026-12-09T14:36:52.827Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -37050,7 +37050,7 @@
     "name": "www.1fachpizza.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-15T10:15:49.146Z",
+    "controlDate": "2026-12-09T14:45:57.437Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -49401,7 +49401,7 @@
     "name": "www.baugewerbe-magazin.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-15T09:58:59.194Z",
+    "controlDate": "2026-12-09T14:32:57.278Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -52026,7 +52026,7 @@
     "name": "www.computer-automation.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-15T10:06:17.649Z",
+    "controlDate": "2026-12-09T14:34:53.986Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -54182,7 +54182,7 @@
     "name": "Wirtschaftskurier",
     "rfPublicPrivate": false,
     "type": "print",
-    "controlDate": "2026-06-15T09:48:06.608Z",
+    "controlDate": "2026-12-09T14:21:45.030Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -54271,7 +54271,7 @@
     "name": "www.wirtschaftskurier.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-15T09:48:40.720Z",
+    "controlDate": "2026-12-09T14:22:27.152Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -56428,7 +56428,7 @@
     "name": "Börse am Sonntag",
     "rfPublicPrivate": false,
     "type": "print",
-    "controlDate": "2026-06-15T09:47:45.827Z",
+    "controlDate": "2026-12-09T14:21:25.578Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -56510,7 +56510,7 @@
     "name": "www.boerse-am-sonntag.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-15T09:48:17.296Z",
+    "controlDate": "2026-12-09T14:21:52.694Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -58021,7 +58021,7 @@
     "name": "www.elektroniknet.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-15T09:59:06.531Z",
+    "controlDate": "2026-12-09T14:33:06.677Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -76209,7 +76209,7 @@
     "rfStatewide": false,
     "name": "PC go",
     "type": "print",
-    "controlDate": "2026-06-15T10:05:27.429Z",
+    "controlDate": "2026-12-09T14:34:31.779Z",
     "pressKind": "EDV",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -76235,7 +76235,7 @@
     "rfStatewide": false,
     "name": "Audio + stereoplay",
     "type": "print",
-    "controlDate": "2026-06-15T10:03:22.290Z",
+    "controlDate": "2026-12-09T14:34:06.445Z",
     "pressKind": "Kino/Video/Audio",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -76313,7 +76313,7 @@
     "rfStatewide": false,
     "name": "connect",
     "type": "print",
-    "controlDate": "2026-06-15T10:05:34.120Z",
+    "controlDate": "2026-12-09T14:34:40.555Z",
     "pressKind": "EDV",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -76339,7 +76339,7 @@
     "rfStatewide": false,
     "name": "PC Magazin",
     "type": "print",
-    "controlDate": "2026-06-15T10:05:21.148Z",
+    "controlDate": "2026-12-09T14:34:18.603Z",
     "pressKind": "EDV",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -76368,7 +76368,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-15T10:06:53.572Z",
+    "controlDate": "2026-12-09T14:35:47.830Z",
     "state": "active"
   },
   {
@@ -76386,7 +76386,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-15T10:07:50.322Z",
+    "controlDate": "2026-12-09T14:36:44.859Z",
     "state": "active"
   },
   {
@@ -88831,7 +88831,7 @@
     "name": "www.weltderwunder.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-15T10:23:01.428Z",
+    "controlDate": "2026-12-09T14:55:13.868Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -96101,7 +96101,7 @@
     "name": "www.industrial-production.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-15T10:07:07.384Z",
+    "controlDate": "2026-12-09T14:36:02.501Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -102848,7 +102848,7 @@
     "name": "www.labo.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-15T10:07:20.046Z",
+    "controlDate": "2026-12-09T14:36:13.832Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -106108,7 +106108,7 @@
     "name": "www.lanline.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-15T10:07:33.230Z",
+    "controlDate": "2026-12-09T14:36:27.336Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -108103,7 +108103,7 @@
     "rfStatewide": false,
     "name": "Markt und Mittelstand",
     "type": "print",
-    "controlDate": "2026-06-15T09:47:57.561Z",
+    "controlDate": "2026-12-09T14:21:35.070Z",
     "pressKind": "Wirtschaft",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -108128,7 +108128,7 @@
     "name": "www.materialfluss.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-15T10:07:42.617Z",
+    "controlDate": "2026-12-09T14:36:36.353Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -126669,7 +126669,7 @@
     "rfStatewide": false,
     "name": "Flugmodell",
     "type": "print",
-    "controlDate": "2026-06-15T10:14:53.142Z",
+    "controlDate": "2026-12-09T14:44:51.148Z",
     "pressKind": "sonstige",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -126698,7 +126698,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-15T10:16:23.629Z",
+    "controlDate": "2026-12-09T14:46:36.259Z",
     "state": "active"
   },
   {
@@ -155062,7 +155062,7 @@
     "name": "www.connect-professional.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-15T10:06:43.931Z",
+    "controlDate": "2026-12-09T14:35:31.661Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -155086,7 +155086,7 @@
     "name": "www.connect-living.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-15T10:06:33.528Z",
+    "controlDate": "2026-12-09T14:35:20.290Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -155110,7 +155110,7 @@
     "name": "www.connect-channel.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-15T10:06:25.401Z",
+    "controlDate": "2026-12-09T14:35:10.498Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -162206,7 +162206,7 @@
     "name": "www.theeuropean.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-15T09:48:34.016Z",
+    "controlDate": "2026-12-09T14:22:17.605Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
