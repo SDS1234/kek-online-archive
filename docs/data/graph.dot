@@ -46389,7 +46389,7 @@ digraph {
     num_medias=88
     num_medias_weighted=9.0297
     name="5be1a6b6-b042-4d7b-a2db-c2d3138010ea"
-    in_degree=13
+    in_degree=12
     out_degree=1
   ];
   3866 [
@@ -133890,11 +133890,11 @@ digraph {
     label="Schiffmann, Annette"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=250
-    num_medias_weighted=0.1047
+    num_medias=0
+    num_medias_weighted=0.0000
     name="5be1a6b6-3808-4b59-9b08-53fa47ee0670"
     in_degree=0
-    out_degree=1
+    out_degree=0
   ];
   11158 [
     type=shareholder
@@ -137742,11 +137742,11 @@ digraph {
     label="Schäfer, Anke"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=0
-    num_medias_weighted=0.0000
+    num_medias=250
+    num_medias_weighted=0.1047
     name="6b096766-a7ce-4725-b284-4afe1a8af3ba"
     in_degree=0
-    out_degree=0
+    out_degree=1
   ];
   11479 [
     type=shareholder
@@ -138549,7 +138549,7 @@ digraph {
     num_medias=88
     num_medias_weighted=0.0000
     name="5ecbc539-6d62-47d7-a464-56cee27376b8"
-    in_degree=1
+    in_degree=0
     out_degree=1
   ];
   11546 [
@@ -151914,11 +151914,11 @@ digraph {
     label="SZ Beteiligungs GmbH & Co. KG"
     num_owners=13
     num_owners_weighted=12.0000
-    num_medias=88
+    num_medias=0
     num_medias_weighted=0.0000
     name="6050cddf-c64b-478d-8b9e-2db2466377a8"
     in_degree=12
-    out_degree=2
+    out_degree=1
   ];
   12660 [
     type=shareholder
@@ -155190,7 +155190,7 @@ digraph {
     label="Theiss & Binkowski Aalen Verwaltungs-GmbH"
     num_owners=13
     num_owners_weighted=13.0000
-    num_medias=88
+    num_medias=0
     num_medias_weighted=0.0000
     name="685d1052-bf6f-48e3-870a-6d67a34a1d42"
     in_degree=1
@@ -155226,11 +155226,11 @@ digraph {
     label="Theiss, Claudia"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=88
-    num_medias_weighted=0.0903
+    num_medias=0
+    num_medias_weighted=0.0000
     name="5ce7dd2b-7130-4fa7-b3e9-9996431186d8"
     in_degree=0
-    out_degree=2
+    out_degree=1
   ];
   12936 [
     type=shareholder
@@ -265453,10 +265453,6 @@ digraph {
     weight=25.2
     type=owns
   ];
-  11157 -> 11401 [
-    weight=1
-    type=owns
-  ];
   11160 -> 735 [
     weight=100
     type=owns
@@ -266858,6 +266854,10 @@ digraph {
     type=operates
   ];
   11475 -> 12627 [
+    weight=1
+    type=owns
+  ];
+  11478 -> 11401 [
     weight=1
     type=owns
   ];
@@ -271441,10 +271441,6 @@ digraph {
     weight=26.52
     type=owns
   ];
-  12659 -> 11545 [
-    weight=100
-    type=owns
-  ];
   12659 -> 12932 [
     weight=100
     type=owns
@@ -272658,10 +272654,6 @@ digraph {
     type=owns
   ];
   12934 -> 12659 [
-    weight=1
-    type=owns
-  ];
-  12935 -> 3865 [
     weight=1
     type=owns
   ];
