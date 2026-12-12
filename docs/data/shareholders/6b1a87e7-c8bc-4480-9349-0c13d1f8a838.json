@@ -1,6 +1,4 @@
 {
-  "name": "Ancat HoldCo Management GmbH",
-  "squuid": "6b1a87e7-c8bc-4480-9349-0c13d1f8a838",
   "owns": [
     {
       "complementaryPartner": true,
@@ -15,6 +13,14 @@
     }
   ],
   "state": "active",
+  "city": "Frankfurt/M.",
+  "pseudoCompany": false,
+  "street": "Amelia-Mary-Earhart-Str.",
+  "name": "Ancat HoldCo Management GmbH",
+  "naturalPerson": false,
+  "squuid": "6b1a87e7-c8bc-4480-9349-0c13d1f8a838",
+  "controlDate": "2026-12-11T11:41:34.734Z",
+  "streetNumber": "8",
   "organizations": [
     {
       "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -26,5 +32,6 @@
       "name": "DL",
       "type": "organization"
     }
-  ]
+  ],
+  "zipcode": "60549"
 }

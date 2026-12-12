@@ -1,6 +1,4 @@
 {
-  "name": "Ancat Sports Holding (HK) 2 Limited",
-  "squuid": "6b1a881d-305c-491e-9dda-a5b0b5356c01",
   "owns": [
     {
       "type": "own",
@@ -14,6 +12,12 @@
     }
   ],
   "state": "active",
+  "city": "Hongkong",
+  "pseudoCompany": false,
+  "name": "Ancat Sports Holding (HK) 2 Limited",
+  "naturalPerson": false,
+  "squuid": "6b1a881d-305c-491e-9dda-a5b0b5356c01",
+  "controlDate": "2026-12-11T11:39:32.725Z",
   "organizations": [
     {
       "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
