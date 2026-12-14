@@ -38307,7 +38307,7 @@ digraph {
   3192 [
     type=print
     state=active
-    label="Ecos de Espana"
+    label=Ecos
     num_owners=22
     num_owners_weighted=11.1660
     num_medias=0
@@ -114883,7 +114883,7 @@ digraph {
     num_owners=5
     num_owners_weighted=4.0000
     num_medias=77
-    num_medias_weighted=7.5378
+    num_medias_weighted=7.5641
     name="5be1a6b6-d580-48f8-954f-8f0fb3adcaa1"
     in_degree=5
     out_degree=1
@@ -211876,8 +211876,8 @@ digraph {
     type=online
     state=active
     label="www.zeit.de"
-    num_owners=22
-    num_owners_weighted=11.1660
+    num_owners=1
+    num_owners_weighted=1.0000
     num_medias=0
     num_medias_weighted=0.0000
     name="5be1a6b1-f69f-487a-a35f-7650b87c5eb2"
@@ -211888,8 +211888,8 @@ digraph {
     type=online
     state=active
     label="www.zeit.de/zeitmagazin"
-    num_owners=22
-    num_owners_weighted=11.1660
+    num_owners=1
+    num_owners_weighted=1.0000
     num_medias=0
     num_medias_weighted=0.0000
     name="6864deae-1752-4410-bb95-70ac7634712c"
@@ -211900,8 +211900,8 @@ digraph {
     type=online
     state=active
     label="www.zeit.de/zett"
-    num_owners=22
-    num_owners_weighted=11.1660
+    num_owners=1
+    num_owners_weighted=1.0000
     num_medias=0
     num_medias_weighted=0.0000
     name="6348145c-9f47-4cf1-af6e-deee5fff2854"
@@ -213206,15 +213206,15 @@ digraph {
   ];
   17767 [
     type=shareholder
-    state=active
+    state=archived
     label="Zeit Online GmbH"
-    num_owners=21
-    num_owners_weighted=10.1660
-    num_medias=3
-    num_medias_weighted=3.0000
+    num_owners=0
+    num_owners_weighted=0.0000
+    num_medias=0
+    num_medias_weighted=0.0000
     name="5be1a6b6-547b-49b7-8252-0c93219905df"
-    in_degree=1
-    out_degree=3
+    in_degree=0
+    out_degree=0
   ];
   17768 [
     type=shareholder
@@ -213547,7 +213547,7 @@ digraph {
     num_owners=6
     num_owners_weighted=5.0000
     num_medias=77
-    num_medias_weighted=7.5378
+    num_medias_weighted=7.5641
     name="5be1a6b6-027c-471b-81f3-cc55a0d0c141"
     in_degree=2
     out_degree=12
@@ -213742,7 +213742,7 @@ digraph {
     num_medias_weighted=26.0000
     name="5be1a6b6-dd6a-41c7-81ed-4225dceddcfb"
     in_degree=3
-    out_degree=12
+    out_degree=14
   ];
   17812 [
     type=shareholder
@@ -279845,18 +279845,6 @@ digraph {
     weight=50
     type=owns
   ];
-  17767 -> 17656 [
-    weight=100
-    type=operates
-  ];
-  17767 -> 17657 [
-    weight=100
-    type=operates
-  ];
-  17767 -> 17658 [
-    weight=100
-    type=operates
-  ];
   17768 -> 238 [
     weight=100
     type=operates
@@ -280038,11 +280026,11 @@ digraph {
     type=owns
   ];
   17795 -> 7124 [
-    weight=37.6
+    weight=49.6
     type=owns
   ];
   17795 -> 7125 [
-    weight=37.3
+    weight=49.6
     type=owns
   ];
   17795 -> 7801 [
@@ -280429,10 +280417,6 @@ digraph {
     weight=100
     type=operates
   ];
-  17811 -> 17767 [
-    weight=100
-    type=owns
-  ];
   17811 -> 17768 [
     weight=100
     type=owns
@@ -280474,6 +280458,18 @@ digraph {
     type=operates
   ];
   17811 -> 17467 [
+    weight=100
+    type=operates
+  ];
+  17811 -> 17656 [
+    weight=100
+    type=operates
+  ];
+  17811 -> 17657 [
+    weight=100
+    type=operates
+  ];
+  17811 -> 17658 [
     weight=100
     type=operates
   ];

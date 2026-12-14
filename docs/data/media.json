@@ -1894,7 +1894,7 @@
     "rfStatewide": false,
     "name": "Geseker Zeitung",
     "type": "print",
-    "controlDate": "2026-06-16T12:16:38.513Z",
+    "controlDate": "2026-12-14T11:33:56.283Z",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
       "name": "Online Medienangebot",
@@ -1922,7 +1922,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-10-29T11:34:56.658Z",
+    "controlDate": "2026-12-14T11:34:22.819Z",
     "state": "active"
   },
   {
@@ -2985,7 +2985,7 @@
     "rfStatewide": false,
     "name": "WAZ Westdeutsche Allgemeine (Ausgaben westl. Ruhrgebiet/Niederrhein)",
     "type": "print",
-    "controlDate": "2026-06-16T12:50:14.033Z",
+    "controlDate": "2026-12-14T14:49:26.720Z",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
       "name": "Online Medienangebot",
@@ -3059,7 +3059,7 @@
     "rfStatewide": false,
     "name": "Neue Rhein Zeitung",
     "type": "print",
-    "controlDate": "2026-06-16T12:49:52.816Z",
+    "controlDate": "2026-12-14T14:49:02.891Z",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
       "name": "Online Medienangebot",
@@ -3183,7 +3183,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-10-11T13:28:01.226Z",
+    "controlDate": "2026-12-14T14:24:28.613Z",
     "state": "active"
   },
   {
@@ -6736,7 +6736,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-16T12:00:51.059Z",
+    "controlDate": "2026-12-14T11:22:51.815Z",
     "state": "active"
   },
   {
@@ -6754,7 +6754,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-16T12:00:06.836Z",
+    "controlDate": "2026-12-14T11:22:07.533Z",
     "state": "active"
   },
   {
@@ -6812,7 +6812,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-16T11:59:58.086Z",
+    "controlDate": "2026-12-14T11:21:52.097Z",
     "state": "active"
   },
   {
@@ -6830,7 +6830,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-16T12:00:42.436Z",
+    "controlDate": "2026-12-14T11:22:42.126Z",
     "state": "active"
   },
   {
@@ -6848,7 +6848,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-16T12:00:32.667Z",
+    "controlDate": "2026-12-14T11:22:31.473Z",
     "state": "active"
   },
   {
@@ -6866,7 +6866,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-16T12:00:21.391Z",
+    "controlDate": "2026-12-14T11:22:20.752Z",
     "state": "active"
   },
   {
@@ -12270,7 +12270,7 @@
     "rfStatewide": false,
     "name": "Kunst und Auktionen",
     "type": "print",
-    "controlDate": "2026-06-16T12:04:01.909Z",
+    "controlDate": "2026-12-14T11:27:59.625Z",
     "pressKind": "Kunst",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -12299,7 +12299,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-16T12:04:19.959Z",
+    "controlDate": "2026-12-14T11:30:05.204Z",
     "state": "active"
   },
   {
@@ -19159,7 +19159,7 @@
     "rfStatewide": false,
     "name": "t3n Magazin - digital pioneers",
     "type": "print",
-    "controlDate": "2026-06-15T15:05:50.155Z",
+    "controlDate": "2026-12-14T10:27:59.062Z",
     "pressKind": "EDV",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -26888,7 +26888,7 @@
     "name": "www.blicker-lippstadt.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-10-29T11:34:26.908Z",
+    "controlDate": "2026-12-14T11:34:09.819Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -37211,7 +37211,7 @@
     "name": "Business & People (Ausgabe Metropolregion Hamburg)",
     "rfPublicPrivate": false,
     "type": "print",
-    "controlDate": "2026-06-16T12:35:07.093Z",
+    "controlDate": "2026-12-14T14:26:31.772Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -37274,7 +37274,7 @@
     "name": "www.business-people-magazin.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-11-16T11:45:27.091Z",
+    "controlDate": "2026-12-14T14:27:05.219Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -52194,7 +52194,7 @@
     "name": "www.lokalstimme.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-16T12:32:46.609Z",
+    "controlDate": "2026-12-14T14:24:35.880Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -55765,7 +55765,7 @@
     "name": "www.rictv.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-15T15:11:12.087Z",
+    "controlDate": "2026-12-14T10:31:04.395Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -76830,7 +76830,7 @@
     "rfStatewide": false,
     "name": "Iserlohner Kreisanzeiger und Zeitung",
     "type": "print",
-    "controlDate": "2026-06-16T12:32:26.091Z",
+    "controlDate": "2026-12-14T14:24:16.836Z",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
       "name": "Online Medienangebot",
@@ -76855,7 +76855,7 @@
     "rfStatewide": false,
     "name": "Stader Tageblatt",
     "type": "print",
-    "controlDate": "2026-06-16T12:35:22.782Z",
+    "controlDate": "2026-12-14T14:26:52.707Z",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
       "name": "Online Medienangebot",
@@ -76883,7 +76883,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-16T12:35:47.997Z",
+    "controlDate": "2026-12-14T14:27:27.148Z",
     "state": "active"
   },
   {
@@ -76898,7 +76898,7 @@
     "rfStatewide": false,
     "name": "Neue Westfälische",
     "type": "print",
-    "controlDate": "2026-06-16T12:43:01.416Z",
+    "controlDate": "2026-12-14T14:36:06.355Z",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
       "name": "Online Medienangebot",
@@ -76926,7 +76926,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-16T12:43:25.857Z",
+    "controlDate": "2026-12-14T14:46:11.108Z",
     "state": "active"
   },
   {
@@ -76992,7 +76992,7 @@
     "rfStatewide": false,
     "name": "Neue Ruhr Zeitung",
     "type": "print",
-    "controlDate": "2026-06-16T12:50:02.976Z",
+    "controlDate": "2026-12-14T14:49:12.308Z",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
       "name": "Online Medienangebot",
@@ -77157,7 +77157,7 @@
     "rfStatewide": false,
     "name": "Weltkunst",
     "type": "print",
-    "controlDate": "2026-06-16T12:04:09.600Z",
+    "controlDate": "2026-12-14T11:28:08.913Z",
     "pressKind": "Kunst",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -98025,7 +98025,7 @@
     "rfStatewide": false,
     "name": "MIT Technology Review",
     "type": "print",
-    "controlDate": "2026-06-15T15:05:41.531Z",
+    "controlDate": "2026-12-14T10:27:45.504Z",
     "pressKind": "Wirtschaft",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -98488,7 +98488,7 @@
     "rfStatewide": false,
     "name": "Spotlight",
     "type": "print",
-    "controlDate": "2026-06-16T11:59:49.566Z",
+    "controlDate": "2026-12-14T11:21:38.933Z",
     "pressKind": "Wissen",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -98514,7 +98514,7 @@
     "rfStatewide": false,
     "name": "écoute",
     "type": "print",
-    "controlDate": "2026-06-16T12:00:58.834Z",
+    "controlDate": "2026-12-14T11:22:59.712Z",
     "pressKind": "Wissen",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -98538,9 +98538,9 @@
       "type": "organization"
     },
     "rfStatewide": false,
-    "name": "Ecos de Espana",
+    "name": "Ecos",
     "type": "print",
-    "controlDate": "2026-06-16T11:59:39.981Z",
+    "controlDate": "2026-12-14T11:21:22.779Z",
     "pressKind": "Wissen",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -98566,7 +98566,7 @@
     "rfStatewide": false,
     "name": "Adesso",
     "type": "print",
-    "controlDate": "2026-06-16T11:59:15.326Z",
+    "controlDate": "2026-12-14T11:20:47.443Z",
     "pressKind": "Wissen",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -98617,7 +98617,7 @@
     "rfStatewide": false,
     "name": "Business Spotlight",
     "type": "print",
-    "controlDate": "2026-06-16T11:59:22.539Z",
+    "controlDate": "2026-12-14T11:20:56.898Z",
     "pressKind": "Wissen",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -98643,7 +98643,7 @@
     "rfStatewide": false,
     "name": "Deutsch perfekt",
     "type": "print",
-    "controlDate": "2026-06-16T11:59:28.903Z",
+    "controlDate": "2026-12-14T11:21:03.650Z",
     "pressKind": "Wissen",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -99787,7 +99787,7 @@
     "rfStatewide": false,
     "name": "Der Patriot",
     "type": "print",
-    "controlDate": "2026-06-16T12:16:28.075Z",
+    "controlDate": "2026-12-14T11:33:21.813Z",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
       "name": "Online Medienangebot",
@@ -100979,7 +100979,7 @@
     "rfStatewide": false,
     "name": "Naumburger Tageblatt",
     "type": "print",
-    "controlDate": "2026-11-09T10:30:46.617Z",
+    "controlDate": "2026-12-14T14:32:13.660Z",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
       "name": "Online Medienangebot",
@@ -106133,7 +106133,7 @@
     "name": "IKZ am Sonntag",
     "rfPublicPrivate": false,
     "type": "print",
-    "controlDate": "2026-06-16T12:32:14.641Z",
+    "controlDate": "2026-12-14T14:24:04.510Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -115365,7 +115365,7 @@
     "name": "www.fixundfoxi.tv",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-15T15:11:05.360Z",
+    "controlDate": "2026-12-14T10:30:58.891Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -118629,7 +118629,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-15T15:03:33.841Z",
+    "controlDate": "2026-12-14T10:25:16.349Z",
     "state": "active"
   },
   {
@@ -120872,7 +120872,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-15T15:13:08.460Z",
+    "controlDate": "2026-12-14T10:31:27.435Z",
     "state": "active",
     "matchedNames": [
       "zattoo.com"
@@ -122589,7 +122589,7 @@
       "type": "online-offer-type",
       "state": "active"
     },
-    "controlDate": "2026-06-15T15:06:00.386Z",
+    "controlDate": "2026-12-14T10:28:06.576Z",
     "state": "active"
   },
   {
@@ -129152,7 +129152,7 @@
     "rfStatewide": false,
     "name": "Mitteldeutsche Zeitung (Ausgabe Nebra)",
     "type": "print",
-    "controlDate": "2026-11-09T10:30:29.907Z",
+    "controlDate": "2026-12-14T14:31:26.629Z",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
       "name": "Online Medienangebot",
@@ -132829,7 +132829,7 @@
     "rfStatewide": false,
     "name": "Buxtehuder Tageblatt",
     "type": "print",
-    "controlDate": "2026-06-16T12:35:15.686Z",
+    "controlDate": "2026-12-14T14:26:43.350Z",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
       "name": "Online Medienangebot",
@@ -132854,7 +132854,7 @@
     "rfStatewide": false,
     "name": "Altländer Tageblatt",
     "type": "print",
-    "controlDate": "2026-06-16T12:34:59.571Z",
+    "controlDate": "2026-12-14T14:26:23.204Z",
     "onlineOfferType": {
       "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
       "name": "Online Medienangebot",
@@ -138354,7 +138354,7 @@
     "name": "www.isar-aktuell.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-04-17T10:35:48.795Z",
+    "controlDate": "2026-12-14T10:20:48.078Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -140485,7 +140485,7 @@
     "name": "www.yahoo.com",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-15T15:03:41.449Z",
+    "controlDate": "2026-12-14T10:25:23.004Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -140801,7 +140801,7 @@
     "name": "www.wwe.com",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-15T14:25:41.562Z",
+    "controlDate": "2026-12-14T10:17:57.727Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -150501,7 +150501,7 @@
     "name": "Zeitungsgruppe Neue Westfälische (MVM)",
     "rfPublicPrivate": false,
     "type": "print",
-    "controlDate": "2026-06-16T12:43:09.556Z",
+    "controlDate": "2026-12-14T14:36:16.811Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -157283,7 +157283,7 @@
     "name": "NW am Sonntag",
     "rfPublicPrivate": false,
     "type": "print",
-    "controlDate": "2026-06-16T12:42:53.723Z",
+    "controlDate": "2026-12-14T14:35:57.938Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -166540,7 +166540,7 @@
     "name": "www.yoltv.eu",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-15T15:08:25.558Z",
+    "controlDate": "2026-12-14T10:29:58.137Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -172346,7 +172346,7 @@
     "name": "www.fupa.net/region/lueneburg",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-16T12:35:39.608Z",
+    "controlDate": "2026-12-14T14:27:17.515Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -172970,7 +172970,7 @@
     "name": "www.fupa.net/region/ostwestfalen",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-06-16T12:43:16.261Z",
+    "controlDate": "2026-12-14T14:36:27.065Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
@@ -174223,7 +174223,7 @@
     "name": "www.wochentip.de",
     "rfPublicPrivate": false,
     "type": "online",
-    "controlDate": "2026-10-29T11:36:24.657Z",
+    "controlDate": "2026-12-14T11:34:31.299Z",
     "rfSupervisingAuthority": {
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
