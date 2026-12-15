@@ -1884,7 +1884,7 @@
     "name": "Öko-Test Verlag GmbH & Co. KG",
     "limitedPartnership": true,
     "squuid": "6384a0b7-ee51-4f9e-a07c-5c0aa496461b",
-    "controlDate": "2026-06-16T13:59:43.379Z",
+    "controlDate": "2026-12-14T15:43:13.575Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -1943,7 +1943,7 @@
     "squuid": "6384a111-f59f-4f9f-a5fd-d6494463ff28",
     "name": "Öko-Test Verwaltungsgesellschaft mbH",
     "state": "active",
-    "controlDate": "2026-06-16T13:59:32.779Z",
+    "controlDate": "2026-12-14T15:43:07.447Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -56301,7 +56301,7 @@
     "squuid": "5be1a6b6-4d66-4eae-8419-eff666e157d7",
     "name": "ZVD MEDIENGESELLSCHAFT MBH",
     "state": "active",
-    "controlDate": "2026-06-16T13:43:00.897Z",
+    "controlDate": "2026-12-14T15:42:03.272Z",
     "corporationName": "ZVD Medien",
     "organizations": [
       {
@@ -80242,7 +80242,7 @@
     "squuid": "5be1a6b6-7ee8-46a7-b584-31f00742b7a2",
     "name": "Zweites Deutsches Fernsehen (ZDF) Anstalt des öffentlichen Rechts",
     "state": "active",
-    "controlDate": "2020-06-30T13:58:07.290Z",
+    "controlDate": "2026-12-14T15:49:30.252Z",
     "corporationName": "ZDF",
     "organizations": [
       {
@@ -80357,15 +80357,6 @@
         }
       },
       {
-        "squuid": "5f80675f-fe74-42a4-9fb9-3d2791aba521",
-        "type": "operate",
-        "state": "active",
-        "held": {
-          "squuid": "5f80671e-37d5-4655-a760-ffb1c33dfe4d",
-          "name": "www.zdf.de/dokumentation/zdfinfo-doku"
-        }
-      },
-      {
         "squuid": "5f8067c7-37d1-4754-a61c-ee59be70d445",
         "type": "operate",
         "state": "active",
@@ -80389,7 +80380,7 @@
         "state": "active",
         "held": {
           "squuid": "63bc58e4-8771-422c-b715-7c854e0f9665",
-          "name": "www.zdf.de/sendung-verpasst"
+          "name": "www.zdf.de/mediathek"
         }
       }
     ]
@@ -83754,7 +83745,7 @@
     "name": "Zeitungsverlag Rubens GmbH & Co. KG",
     "limitedPartnership": true,
     "squuid": "5be1a6b6-cf69-4ed0-a3d0-55dbe01f0150",
-    "controlDate": "2026-05-12T10:56:56.170Z",
+    "controlDate": "2026-12-14T15:17:04.912Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -98734,7 +98725,7 @@
     "squuid": "5be1a6b6-f57c-4e34-b990-e3ec4da12782",
     "name": "Zeitungsverlag und Druckerei Kreh GmbH & Co.",
     "state": "active",
-    "controlDate": "2026-06-16T13:24:26.615Z",
+    "controlDate": "2026-12-14T15:18:57.483Z",
     "limitedPartnership": true,
     "organizations": [
       {
@@ -126817,7 +126808,7 @@
     "squuid": "5be1a6b6-00d8-4861-8b6e-588d866c8560",
     "name": "ZGO Zeitungsgruppe Ostfriesland GmbH",
     "state": "active",
-    "controlDate": "2026-06-16T13:32:48.835Z",
+    "controlDate": "2026-12-14T15:33:22.178Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -140489,7 +140480,7 @@
     "squuid": "5be1a6b6-55ed-4312-a135-160c1e51305f",
     "name": "Österreichischer Rundfunk (ORF)",
     "state": "active",
-    "controlDate": "2020-07-03T13:27:17.777Z",
+    "controlDate": "2026-12-14T15:49:16.212Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -166983,7 +166974,7 @@
     "squuid": "63e11784-e618-4925-9e01-08d700ea7a63",
     "name": "ZLP Zeitungsring Lokalpresse Bad Vilbel GmbH",
     "state": "active",
-    "controlDate": "2026-06-16T13:39:10.891Z",
+    "controlDate": "2026-12-14T15:39:38.118Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -167606,7 +167597,7 @@
     "squuid": "5ec7b6df-7d26-4228-a5b1-24f76c08e53d",
     "name": "ZHH Verwaltungs GmbH",
     "state": "active",
-    "controlDate": "2026-06-16T13:36:04.544Z",
+    "controlDate": "2026-12-14T15:36:29.628Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -188518,7 +188509,7 @@
     "squuid": "66962cd8-d510-4c49-b5cf-1b2300254d1f",
     "name": "Zweite DMNNB Immobilien Verwaltungs GmbH",
     "state": "active",
-    "controlDate": "2026-06-16T13:52:03.073Z",
+    "controlDate": "2026-12-14T15:42:25.440Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -204534,7 +204525,7 @@
     "squuid": "5ec3bbfc-b49f-4269-a646-76446410209e",
     "name": "Ziegler Verwaltungs GmbH",
     "state": "active",
-    "controlDate": "2026-06-16T13:38:50.766Z",
+    "controlDate": "2026-12-14T15:37:24.497Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -222402,7 +222393,7 @@
     "name": "Zone 7 GmbH & Co. KG",
     "limitedPartnership": true,
     "squuid": "5be1a6b6-58fc-460a-96a4-a6b530ba1fee",
-    "controlDate": "2026-06-16T13:41:01.789Z",
+    "controlDate": "2026-12-14T15:40:53.947Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -233524,7 +233515,7 @@
     "name": "Zeitverlag Gerd Bucerius GmbH & Co KG",
     "limitedPartnership": true,
     "squuid": "5be1a6b6-dd6a-41c7-81ed-4225dceddcfb",
-    "controlDate": "2026-06-16T13:28:49.092Z",
+    "controlDate": "2026-12-14T15:22:15.856Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -240828,7 +240819,7 @@
     "squuid": "5be1a6b6-0b28-465d-85cc-0aa7f8b34e92",
     "name": "Karl Elser GmbH, Buch- und Zeitungsverlag",
     "state": "active",
-    "controlDate": "2026-10-20T10:23:30.794Z",
+    "controlDate": "2026-12-14T16:35:40.762Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -245041,7 +245032,7 @@
     "name": "Zeitungsverlag Unna GmbH & Co KG",
     "limitedPartnership": true,
     "squuid": "5be1a6b6-cca4-4e6b-918b-dc69a860cd06",
-    "controlDate": "2026-06-16T13:26:43.371Z",
+    "controlDate": "2026-12-14T15:20:05.084Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -261240,7 +261231,7 @@
     "squuid": "5be1a6b6-4874-43dd-8fbc-3ba27494b788",
     "name": "Öko-Test AG",
     "state": "active",
-    "controlDate": "2026-06-16T13:58:45.335Z",
+    "controlDate": "2026-12-14T15:42:55.735Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -288791,7 +288782,7 @@
     "squuid": "5f3ba70f-c5dd-4c4a-a92b-1bd626a39caa",
     "name": "Zone 7 Verwaltungs GmbH",
     "state": "active",
-    "controlDate": "2026-06-16T13:40:52.349Z",
+    "controlDate": "2026-12-14T15:40:47.600Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
@@ -290570,7 +290561,7 @@
     "name": "ZHH Zeitungsholding Hessen GmbH & Co. KG",
     "limitedPartnership": true,
     "squuid": "5be1a6b6-da8a-46ce-a397-ba4696d4d7ae",
-    "controlDate": "2026-06-16T13:37:17.240Z",
+    "controlDate": "2026-12-14T15:37:11.424Z",
     "organizations": [
       {
         "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -291434,7 +291425,7 @@
     "squuid": "5be1a6b6-1c24-453f-8655-277fa3f7bae3",
     "name": "Zentralrat der Juden in Deutschland K. d. ö. R.",
     "state": "active",
-    "controlDate": "2020-05-29T11:03:02.664Z",
+    "controlDate": "2026-12-14T15:26:12.222Z",
     "organizations": [
       {
         "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
