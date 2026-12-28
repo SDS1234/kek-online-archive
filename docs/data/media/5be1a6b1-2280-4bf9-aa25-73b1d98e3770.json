@@ -8,7 +8,7 @@
     "type": "press-magazine-type",
     "state": "active"
   },
-  "pressAsOfDate": "I/26",
+  "pressAsOfDate": "III/26",
   "squuid": "5be1a6b1-2280-4bf9-aa25-73b1d98e3770",
   "marketReach": 0.5033134503409644,
   "organization": {
@@ -32,7 +32,7 @@
   "pressEditionsIVW": true,
   "pressDistributionArea": "bundesweit",
   "type": "print",
-  "controlDate": "2026-04-13T13:35:23.050Z",
+  "controlDate": "2026-12-28T15:27:40.116Z",
   "pressKind": "Programm",
   "onlineOfferType": {
     "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -41,7 +41,7 @@
     "state": "active"
   },
   "marketReach1429": 0.6600211938827016,
-  "pressEditionsSold": 56863,
+  "pressEditionsSold": 53015,
   "pressType": {
     "squuid": "5be1a6b0-8202-4312-8190-cd96a1973f23",
     "name": "Zeitschrift",

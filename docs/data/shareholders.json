@@ -159513,6 +159513,31 @@
     ]
   },
   {
+    "squuid": "6b3247c6-2e01-4337-8661-37c00b54b2e7",
+    "name": "MIKADO Medienhaus GmbH & Co. KG",
+    "state": "active",
+    "limitedPartnership": true,
+    "organizations": [
+      {
+        "squuid": "5b08310a-5980-45c0-b994-009426dae8df",
+        "name": "MA HSH",
+        "fullName": "Medienanstalt Hamburg/Schleswig-Holstein",
+        "type": "organization"
+      }
+    ],
+    "operates": [
+      {
+        "squuid": "6b3247e5-2ffe-4f02-b852-652a18a99c7a",
+        "type": "operate",
+        "state": "active",
+        "held": {
+          "squuid": "6a5632f4-76f4-4885-a516-9bd9ff99b162",
+          "name": "TV Hamburg DIREKT"
+        }
+      }
+    ]
+  },
+  {
     "squuid": "5ce2bf02-7920-4780-821d-6cc864736c01",
     "name": "Borussia VfL 1900 Mönchengladbach GmbH",
     "state": "active",

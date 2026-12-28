@@ -1,0 +1,30 @@
+{
+  "state": "active",
+  "city": "Hamburg",
+  "street": "Mittelweg ",
+  "name": "MIKADO Medienhaus GmbH & Co. KG",
+  "naturalPerson": false,
+  "limitedPartnership": true,
+  "squuid": "6b3247c6-2e01-4337-8661-37c00b54b2e7",
+  "streetNumber": "111",
+  "organizations": [
+    {
+      "squuid": "5b08310a-5980-45c0-b994-009426dae8df",
+      "name": "MA HSH",
+      "type": "organization",
+      "fullName": "Medienanstalt Hamburg/Schleswig-Holstein"
+    }
+  ],
+  "zipcode": "20149",
+  "operates": [
+    {
+      "type": "operate",
+      "held": {
+        "name": "TV Hamburg DIREKT",
+        "squuid": "6a5632f4-76f4-4885-a516-9bd9ff99b162"
+      },
+      "squuid": "6b3247e5-2ffe-4f02-b852-652a18a99c7a",
+      "state": "active"
+    }
+  ]
+}

@@ -4,9 +4,9 @@
     "105703 Schwäbische Zeitung Gesamtausgabe"
   ],
   "state": "active",
-  "pressAsOfDate": "I/26",
+  "pressAsOfDate": "III/26",
   "squuid": "6a8d4a8a-cfbd-42a9-80fb-ca4ca40f016f",
-  "marketReach": 1.1930747839607692,
+  "marketReach": 1.1539128925906645,
   "organization": {
     "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
     "name": "DL",
@@ -29,16 +29,16 @@
   "rfPublicPrivate": false,
   "pressDistributionArea": "Lk Biberach, Lk Lindau, Lk Ravensburg, Lk Sigmaringen, Lk Tuttlingen, Alb-Donau-Kreis, Bodenseekreis, Ostalbkreis, Zollernalbkreis",
   "type": "print",
-  "pressEditionsEpaper": 32501,
-  "controlDate": "2026-08-25T08:11:32.728Z",
+  "pressEditionsEpaper": 33038,
+  "controlDate": "2026-12-28T12:19:39.589Z",
   "rfSupervisingAuthority": {
     "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
     "name": "DL",
     "type": "organization"
   },
   "pressEditionsComments": "Sonntagsausgabe nur als ePaper",
-  "marketReach1429": 0.6158833063209076,
-  "pressEditionsSold": 119059,
+  "marketReach1429": 0.6016466117796073,
+  "pressEditionsSold": 113675,
   "pressType": {
     "squuid": "5be1a6b0-e4cc-4064-9625-597855abfd7c",
     "name": "Zeitung",

@@ -8,7 +8,7 @@
     "type": "press-magazine-type",
     "state": "active"
   },
-  "pressAsOfDate": "I/26",
+  "pressAsOfDate": "III/26",
   "squuid": "5be1a6b1-265d-4182-bdc8-e61b1f6498cc",
   "marketReach": 1.0594437442362274,
   "organization": {
@@ -32,8 +32,8 @@
   "pressEditionsIVW": true,
   "pressDistributionArea": "bundesweit",
   "type": "print",
-  "pressEditionsEpaper": 123696,
-  "controlDate": "2026-07-06T14:17:53.299Z",
+  "pressEditionsEpaper": 121783,
+  "controlDate": "2026-12-28T18:01:53.921Z",
   "pressKind": "Sonstige",
   "onlineOfferType": {
     "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -43,7 +43,7 @@
   },
   "pressEditionsComments": "Auflage inkl. Welt am Sonntag kompakt",
   "marketReach1429": 1.473535688668357,
-  "pressEditionsSold": 267995,
+  "pressEditionsSold": 258885,
   "pressType": {
     "squuid": "5be1a6b0-8202-4312-8190-cd96a1973f23",
     "name": "Zeitschrift",
