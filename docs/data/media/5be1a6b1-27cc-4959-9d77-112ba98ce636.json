@@ -8,7 +8,7 @@
     "type": "press-magazine-type",
     "state": "active"
   },
-  "pressAsOfDate": "IV/25",
+  "pressAsOfDate": "III/26",
   "squuid": "5be1a6b1-27cc-4959-9d77-112ba98ce636",
   "marketReach": 0.0630934239743659,
   "organization": {
@@ -32,8 +32,8 @@
   "pressEditionsIVW": true,
   "pressDistributionArea": "bundesweit",
   "type": "print",
-  "pressEditionsEpaper": 7941,
-  "controlDate": "2026-04-13T13:38:23.748Z",
+  "pressEditionsEpaper": 5819,
+  "controlDate": "2026-12-29T11:44:17.260Z",
   "pressKind": "Wohnen",
   "onlineOfferType": {
     "squuid": "5be1a6b0-e359-4db0-9c54-8ab7d725db5e",
@@ -42,7 +42,7 @@
     "state": "active"
   },
   "marketReach1429": 0.06375875575968852,
-  "pressEditionsSold": 36882,
+  "pressEditionsSold": 40365,
   "pressType": {
     "squuid": "5be1a6b0-8202-4312-8190-cd96a1973f23",
     "name": "Zeitschrift",
